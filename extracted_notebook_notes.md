@@ -1,33 +1,33 @@
-# Extracted Notebook Notes
+# ZwinnaPanda Notes
 
 ## Quotes
-"If the path you are on is too easy, then you are on the wrong path."
+> "If the path you are on is too easy, then you are on the wrong path."
 
-"If you fail, never give up because FAIL means 'FIRST ATTEMPT IN LEARNING'.
+> "If you fail, never give up because FAIL means 'FIRST ATTEMPT IN LEARNING'.
 
-End is not the End in fact END means 'EFFORT NEVER DIES'.
+> End is not the End in fact END means 'EFFORT NEVER DIES'.
 
-If you get NO as an answer, remember NO means 'NEXT OPPORTUNITY'.
+> If you get NO as an answer, remember NO means 'NEXT OPPORTUNITY'.
 
-"I didn't have time to write a short letter, so I wrote a long one instead." - Mark Twain!
+> "I didn't have time to write a short letter, so I wrote a long one instead." - Mark Twain!
 
-Change introduces new forms of failure. Change your mindset.
+> Change introduces new forms of failure. Change your mindset.
 
-Fortune favours the prepared. 
+> Fortune favours the prepared. 
 
-Breaking through your own ceiling.
+> Breaking through your own ceiling.
 
-One misses a great deal looking only at justice.
+> One misses a great deal looking only at justice.
 
-If you only focus on what works, you miss out on a lot of information.
+> If you only focus on what works, you miss out on a lot of information.
 
-Out of sight, out of mind.
+> Out of sight, out of mind.
 
-"Tell me how you measure me, and I will tell you how I will behave." - Eliyahu Goldrett
+> "Tell me how you measure me, and I will tell you how I will behave." - Eliyahu Goldrett
 
-"Without a data you're just another person with an opinion." - William Edwards Deming
+> "Without a data you're just another person with an opinion." - William Edwards Deming
 
-"You should never destroy a fence, change a rule, or do away with a tradition, until you understand why it's there in the first place." - Chesterton's Law
+> "You should never destroy a fence, change a rule, or do away with a tradition, until you understand why it's there in the first place." - Chesterton's Law
 
 ## FEEDBACK
 
@@ -78,7 +78,7 @@ LATTE - receive:
 
 ![Coaching triangle](assets/coaching-triangle.png)
 
-## Page 4 - Comic Agile
+## Comic Agile
 
 https://www.comicagile.net/
 
@@ -182,300 +182,190 @@ Compassionate feedback (listen and try to help).
 - clarity and transparency - document and communicate the rationale behind each categorisation
 
 
-<to be continued>
+## RICE
 
+Scoring model.
 
-**RICE:** 
-- Reach: how many people you optimize your
-- Impact: how much impact
-- Confidence: how confident are you in these
-- Effort: how much effort it takes
+**Reach** - how many people you estimate your initiative will reach in a given timeframe, e.g. 150 customers.
+**Impact** - how many nev conversions you project will result in when users encounter it, e.g. 3 (massive impact), 2 (high impact), 0.5 (low impact).
+**Confidence** - how sure you are, e.g. 100% (high confidence), 80% (medium), 50% (low, moonshot).
+**Effort** - costs, e.g. persons per month, working days, manweeks.
 
 | Reason | Impact | Confidence | Effort |
 |--------|--------|------------|--------|
-| customers per quarter | 3x massive 5x huge 2x medium 0.5x minimal | 100% high 80% medium 50% low somewhat | person per website logging needs |
-| transaction per month | 95% minimal | | |
+| customers per quarter, transactions per month | 3 (massive), 5 (huge), 2 (medium), 0.5 (low), 0.25 (minimal) | 100% (high), 80% (medium), 50% (low, moonshot) | persons per month, working hours |
 
-## Page 9 - Kano
+## Kano
 
-**Kano:**
+Used to prioritize features on a product roadmap based on the degree to which they are likely to satisfy the customer.
 
-Used to prioritize features on a product roadmap
-based on the degree to which they are likely to
-satisfy the customer.
+![Kano](assets/kano.png)
 
-**Satisfaction**
+The team weights features acoording to two criteria:
+1. Their potential to satisfy customers.
+2. The investment needed to implement them.
 
-```
-Delighting ↗
-        /
-       /  Degree of
-      /   implementation
-     /
-Linear ←
-      \
-       \
-        ↘ Dissatisfive
-         Expectation
-```
 
-The Kano model features according to how critical
-& logic oriented be. Satisfy customers &
-2. The investment vs needed to implement them
+| Features to include | Features to avoid |
+|---------------------|-------------------|
+| Basic Excitement Performance | Indifferent dissatisfaction |
 
-| Features to include | Features to avoid | Performance vs Linear |
-|---------------------|-------------------|----------------------|
-| Basic Excitement Performance | | Limited, time & resource constraints |
-| | Different Dissatisfaction | - Maximum features |
-| | | - Rapid features |
-| | | - Many features enhancing |
-| | | Expectation enhancing |
-| | | feature |
+When to use Kano?
+- Limited time.
+- Limited resources.
+- Minimum features.
+- "WOW" feature.
+- Performance enhancing feature.
 
-**Impact Mapping**
+## Impact Mapping
 
-**What?** → **Why?** → **Who?** → **How?** → **What?**
+![Impact Mapping Template](assets/impact-mapping-1.png)
 
-**Why?** - students recent → **Stakeholder** president
-          - behavior/      coordinator
-            intelligence reminding
+![Impact Mapping Example](assets/impact-mapping-2.png)
 
-**What?** - **Persona** 
-     - project how?
-       recently
-       outcome
-       more training
-       Healthy
-       students
+**Goal** - Why are we doing this?
+**Actor** - Who can influence goals?
+**Impact** - How will actors influence goals?
+**Deliverable** - What activities help actors complete goals?
 
-**Great:** Why are we doing this?
-**Actor:** Who are involved, goals?
-**Impact:** How will others, members goals?
-**Deliverables:** What activities, help, achieve, complete goals?
+**Impact Mapping** combines mind mapping and strategic planning to help team explore what behaviors they should try to influence in order to reach particular objective.
 
-**Impact mapping** combines mind mapping
-and strategic planning to help teams achieve
-behavioral stories. They should the importance in order to reach
-a particular outcome.
+Impact mapping does not work in every situation.  
+When used, it reduces waste, increases collaboration and verifies that the team is building the right thing.
 
-**Impact mapping - ideas link - sort - in everything thought.
-Then used, it identifies result, increasing, allowance**
-They - enables that the teams to building - 
-- Do it right things -
+1. Get the team and stakeholders together.
+2. Identify the objective (Why?).
+3. Think about the people who can get us closer to the goal (Who?).
+4. For all the actors, identify behaviors they need to start (Impacts).
+5. For each behavior, identify how organization can help (deliverables).
+6. Decide which deliverable to deliver first to gauge its impact on target objective.
 
-1. Get the dreams and stakeholders together
-2. Design short creative time
-3. Think about those people who can get us closer to the goal
-4. for all the actors, identify, behaviors that lead help - (ours)
-5. Try each behavior identify, the activities, and solutions (impact)
-6. Decide which deliverables to deliver first as we target
+## Story Mapping
 
-## Page 10 - Story Mapping
+Ordering User Stories along two independent dimensions.
+The "map" arrange user activities along the **horizontal
+axis** roughly in the order in which the user would perform a task. Down the **vertical axis**, User Stories are ordered by priority.
 
-**Story Mapping**
 
-Outlining User Stories along time & independent dimensions.
-This usually arranges user activities along the horizontal
-axis, usually in the order in which they should be done
-- Resolve Plan the vertical axis, user, stories and outlined
-by priority.
+| Activity | Find a room |  | Book a room |  |
+|---|---|---|---|---|
+| Steps | Enter search criteria | Browse through rooms | Pick a room | Pay for room |
+| Details | Enter arrival date | Scroll through the list | Add room to the basket | Enter name on card |
+|  | Enter departure date | Move to next list page | View basket | Enter card details |
+|  | Enter number of occupants | View room details | Start checkout | Confirm payment |
 
-**Activity:** Find a room | Build a room
+- Efficiency.
+- Good planning structure.
+- Visualization of a big picture.
+- Promotes inclusion and interactivity.
+- Gets everyone on the same page.
+- Helps with slicing.
+- Retains the flow by identifying dependencies.
 
-| Steps: | Enter sketch, entering, Join sketch, rough. | Push a room, Pay for room |
-|--------|---------------------------------------------|---------------------------|
-| Details: | Enter, spatial, door | Split Arrival through worksheet | Wild team to the validator | Suite report one secret |
-| | Enter departure date | Save to widget View about | Wildlife testing details |
-| | Enter number of occupants | Visit tooltip | Confirm fragment Visit there in page |
-| | Visit dept. |
+## Buy a-feature
 
-**Elaborating:**
-- Good pleading, mindset.
-- Clear breakdown of a big feature.  
-- Step, mapping on the second day.
-- This can be staged.
-- Category now closed for identifying dependencies
+The product team works directly with a group of customers or stakeholders to lear what features or enhancements to the product those participants would value the most.
 
-**Buy vs Feature**
+Each customer gets a fixed amount of money (play money that real one) or candies/tokens.
+Then, they **spend** that **money** on the **proposed** products / **features** - each of which will have its price tag based on its **estimated development** cost.
 
-The product team walks directly with 6 groups
-of customers. Walk they later what kind
-of enhancements to the product they participated would
-value the most.
+![Buy a feature](assets/buy-a-feature.png)
 
-Each customer gets a fixed amount of money
-(play money that real one) & a cancelled tolerance:
-Place them in any of the 4 buckets, each of which
-strategies based on its estimated development costs.
+1. Make a list of initiatives you'd like to prioritize and assign "prices" to each.
+2. Give participants a budgets and send them shopping.
+3. Observe and learn as participants discuss, negotiate, and buy.
+4. Review your participants purchases, and let them explain their decissions to you.
 
-| Feature 1 | Feature 2 | Feature 3 | Feature 4 |
-|-----------|-----------|-----------|-----------|
-| $ | $ | $ | $ |
+Helps with a complicated feature, "wish list", limited development resources.
+Buy a-feature activities put these limited resources into perspective for stakeholders who seem to want everything at once.
 
-1. Make a list of initiatives you'd like -
-2. Assign each slightly level of army & once!
-   - You participants & budgets and secret.
-3. Observe each attendee to prioritize, discuss, -
-   negotiate and, buy - & . . . 6 discuss.
-4. Notice your participants purchases and let them.
-   continue - process & decisions to React -
+## Eisenhower Matrix (Action Matrix)
 
-Helps with a complicated feature, Points, but need, limited
-development, resources.
-5 or so feature activities, put these, limited resources, -
-with use configus to stakeholders, to, seen success.
-- everything, all, at once, -
+**Urgency:** How urgent is this action? Is it time-critical? Is there a deadline coming up? Or is time less of an issue?
 
-## Page 11 - Eisenhower Matrix (Action Matrix)
+**Importance:** How vital is this action for you? Is it critical for your goals or purpose? Does it matter to you? Or don't you care too much about this action?
 
-**Eisenhower Matrix (Action Matrix)**
+![Eisenhower Matrix](assets/eisenhower-matrix.png)
 
-**Urgency:** How urgent is this action? Is it time-
-Critical? Is there a deadline coming up?
-Or is time, less of an issue?
+## Effect vs Impact
 
-**Importance:** How vital is this action for you? Is it
-critical for your goals or purpose? Does it
-matter to your career development, peers?
-Do - should, about this action?
+Similar to Eisenhower Matrix but has more business-like approach.
 
-| NOT urgent | urgent |
-|------------|--------|
-| (1) Do it now! | (2) Decide: schedule a time for it |
-| (3) Delegate: Who can do it for you? | (4) Delete: Eliminate it |
+**Effort:** How much time or energy will it take to complete this action?
 
-**Effect vs Impact**
+**Impact:** How does this action contribute to reaching
+your goals? Does it support you in living your purpose and values?
 
-Similar to Eisenhower Matrix but less, increate
-that direct - free approach.
+![Effort vs Impact](assets/effort-vs-impact.png)
 
-**Effect:** how much study or energy, Will it take,
-to complete this action?
 
-**Impact:** how does this action contribute to reaching
-your overall goals? Does it support you, (else goals
-in yours), purpose and values?
+## Roles-on-the-Radar
 
-| High Effort ← → Low Effort |
-|----------------------------|
-| (1) Reconsider | (2) Get it done! |
-| (3) Plan for later |
+1. Define your roles and goals for each role.
+2. Scope your happiness in each role.
+3. Connect points.
+4. Fill they area.
+5. Unfilled area is your potential.
+6. Prioritize goals accordingly.
 
-**High ← →** 
+![Roles on the Radar](assets/roles-on-the-radar.png)
 
-| **Impact** |
-|------------|
+## WADE Matrix - Focus and Control
 
-## Page 12 - Roles on the Leader
+**What:** Gather data. Write down everything that is happening. Every event and goal.
+**Analog:** Use relative weighting. Weights can be simple: can control / cannot control, going well / going badly.
+**Digital:** Categorize.
+**Execute:** take action.
 
-**Roles on the Leader**
+![WADE Matrix](assets/wade-matrix.png)
 
-1. Define your roles and goals for each role
-2. Scope your responses in each role
-3. Connect points
-4. Fill they areas
-5. Identify areas your potential
-6. Prioritize goals accordingly
+## Value Effort
 
-```
-       consultant
-         /|\
-        / | \
-      60°   |   
-     /      |    \
-   /       fixed  \
-forward            
-           |
-         Scrum
-        Master
-```
-
-**WIDER Matrix - Focus and Control**
-
-**What:** gather data
-**W:** like, does everything that is happening
-**I:** do, when, event and goal
-**D:** Analyse, set, realise priorities
-**E:** -> be simple, can, do, tool, commit, control
-**R:** know, will, control, nearly
-
-**Digital categories**
-- **Execute:** take action
-- **Coach:** control, commit, control
-
-|          | Go for it | Accept or ask for help |
-|----------|-----------|------------------------|
-| Keep it up | Thanks! |                        |
-
-[Panda sticker: "Out of sight, out of mind"]
-
-## Page 13 - Value + Effort
-
-**Value + Effort**
-
-**Value (1-5):** Assessed by the Product Manager, this
-score reflects the business impact of a task. A higher
+**Value (1-5):** Assessed by the Product Manager, this score reflects the business impact or importance of a task. A higher
 score indicates greater value.
 
-**Effort (10-100):** Determined in collaboration with
-the engineering team, this score
-estimates the level of effort required for a task in
-increments of 10.
+**Effort (10-100):** Determined in collaboration with the engineering team, this score estimates the difficulty and time investement required for a task in increments of **10**.
 
-**Assessment:** each task is assigned a Value and
-an Effort score.
+1. **Assessment:** Each task is assigned a Value and an Effort score.
+2. **Calculation:** The prioritization score is calculated by dividing the Effort score by the Value score.
+3. **Prioritization:** Tasks are prioritised based on their final scores, with lower scores indicating higher priority.
 
-**Calculation:** The prioritization score is calculated
-by dividing the Effort score by
-the Value score.
-
-**Prioritization:** Tasks are then based on their
-lower scores, with lower scores indicating
-higher priority.
-
-| Task | Value | Effort | Prioritization Score | Notes |
-|------|-------|--------|---------------------|-------|
-| Implementing Security | 5 | 50 | 10 | High value, moderate effort |
+| Task | Value | Effort | Prioritisation score | Notes |
+|---|---|---|---|---|
+| Implementing Security Feature | 5 | 50 | 10 | Higher value, moderate effort |
 | Dashboard for Analytics | 4 | 60 | 15 | Critical, moderate effort |
-| Upgrading Framework Version | 2 | 50 | 25 | Important for tech team, maintenance, moderate effort |
+| Upgrading Framework Version | 2 | 50 | 25 | Important for long term maintenance, moderate effort |
 
-**Structured approach to prioritization:**
-
-Some low-score tasks may be essential
+Structured approach to prioritization.
+Some low-score tasks may be essential.
 It is crucial to remain flexible.
 
-**Opportunity Scoring**
+## Opportunity Scoring
 
-**Importance vs. satisfaction analysis:**
+**Importance vs. satisfaction analysis**
 
-Ask customers to rate the importance of several
-features in your product, and then to rate how
-satisfied they are with their current implementation.
+Ask customers to rate the importance of several features in your product, and then to rate how satisfied they are with each.  
+Features with high importance score and low satisfaction one are **opportunities**.
 
-Features with high importance score and low
-satisfaction score and poor launches.
+1. Identify the current state of your business.
+2. Determine the desired state of your business.
+3. Pinpoint the gaps in the current state of your business.
+4. Determine the steps to bridge each of these gaps, and weigh their cos and benefit.
 
-**Identify the current state of your business:**
-1. Determine the desired state of your managers.
-2. Map the current state vs. the current state
-3. of your business.
-4. Determine the steps to bridge the gap of these steps.
--- Action steps that can be thought -- 
-
-**Create both a "what if" and product decisions and/or
-hard them survey a sampling of customers by asking
-them to score each of these factors on a 3 pt questions:**
-1. How important is third feature or outcome to you?
-2. How satisfied are you with how this product
-3. delivers this feature
+Create both a list of product features and / or potential outcomes or results from the product, and then survey a sampling of customers by asking them to score each of these features on a 1-to-5 or 1-to-10 scale according to 2 questions:
+1. How important is this feature or outcome to you?
+2. How satisfied are you with how this product delivers today?
 
 **Weighted equation:**
+```
+Importance + max(importance-satisfaction,0) = Opportunity
+```
+**Normal equation**
+```
+Importance + (importance-satisfaction) = Opportunity
+```
 
-**Importance vs. satisfaction analysis:**
-**Importance = Importance - Satisfaction) = opportunity**
-
-**Nominal equation:**
-**Importance ÷ (Importance ÷ Satisfaction) = opportunity**
+<to be continued 03.05.2026>
 
 ## Page 14 - Story Points
 
