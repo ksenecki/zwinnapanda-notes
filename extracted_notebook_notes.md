@@ -365,323 +365,268 @@ Importance + max(importance-satisfaction,0) = Opportunity
 Importance + (importance-satisfaction) = Opportunity
 ```
 
-<to be continued 03.05.2026>
+## Story Points
 
-## Page 14 - Story Points
+Used to estimate the complexity, effort and risk associated with a task or User Story. Unlike traditional methods that measures tasks in terms
+of time (hours or days), Story Points use an abstract measure to provide a more holistic view of the tasks difficulty.
 
-**Story Points**
-
-Used to estimate the complexity, effort and risk
-associated with each project, or liked Story Points.
-Traditional method: that measures tasks in terms
-of time (hours or days). Story Points use an abstract
-measure to provide a more holistic view of the tasks
-at hand.
-
-The modified Fibonacci sequence (0,0.5,1,2,3,5,8,13,20)
-is commonly used in Story Pointing due to its logarithmic
-scaling, making the difference helps in better representing
-the uncertainty and complexity vs. the sizes
-of the tasks themselves.
+The modified Fibonacci sequence (0,0.5,1,2,3,5,8,13,20...) is commonly used in Story Pointing due to its logarithmic scaling nature. The sequence helps in better representing the uncertainty and complexity as the size of the tasks increases.
 
 **Advantages:**
-- Focus on complexity and Effort: It considers multiple
-  factors like complexity, amount of work,
-  and uncertainty.
-- Team-specific method: It's tailored to the team's
-  understanding and capabilities, making
-  it more accurate for internal planning.
-- Avoids misleading precision: By abstracting, in time and not
-  relative scope of disaster, story points
-  are essential from time & focus or
-  hours.
-- Facilities Estimation helps in prioritizing tasks based
-  on their relative effort and complexity.
+- Focus on complexity and Effort: it considers multiple factors like complexity, amount of work,  and risk.
+- Team-specific method: it's tailored to the team's  understanding and capabilities, making it more accurate for internal planning.
+- Avoids misleading precision: estimating in time can give a false sense of precision. Story points abstract away form of time to focus on relative effort.
+- Facilities prioritisation helps in prioritizing tasks based on their relative effort and complexity.
 
-**OT:** Can do multiple tasks like this in a day
-1. If there is a memorize: 3 should have a full
-   by the end of the day.
-2. Third way take more missed a day.
-3. This will take few days, but shorter than a week.
-5. Big tasks, more than a week of work.
-8. Elaborate take majority of a 2-point sprint recommended
-13. Unrealistic too complex others with a Sprint or
-    needs splitting.
+**Example:**
+0.5 - Can do multiple tasks like this in a day.
+1 - If I start in a morning, I should have a working PoC y the end of the day.
+2 - This may take more than a day.
+3 - This will take few days, but shorter than a week.
+5 - Big task. More than a week of work.
+8 - This may take majority of a Sprint. Splitting recommended.
+13 - Unachievable for one person within a Sprint, needs splitting.
 
-## Page 15 - Expert Judgement
+## Expert Judgement
 
-**Expert Judgement**
+You call in an expert with a specific area of expertise, to get a skilled opinion. These experts can be external consultants or internal team
+members, so long as they have the required knowledge base.
 
-You call in an expert with a specific area
-of expertise, to get a skilled guidance? These experts
-draw on method, consultants of reference
-members or long as they have the required
-knowledge base.
+An expert can help you determine how many resources you need to handle a new project, feature or even a new company.
 
-An expert can help you determine how many
-resources you need to handle a new project!
+**Can be used:**
+- when the stakes are high,
+- before project planning,
+- for cost management,
+- during decission-making,
+- with forecasting,
+- for risk management.
 
-**Best practices for the sizes:**
-- Before project planning
-- For cost management
-- For project design & analysis
-- Without forecasting
-- For risk management
-
-**Research the problem:**
-1. Research the problem
-2. Write out your questions
-3. Select your experts
-4. Submit your questions
-5. Review and analyze their judgements
-6. Synopsis judgements in an expert
-7. Communicate results
-
-[Green frog meme sticker]
+1. Research the problem.
+2. Write out your questions.
+3. Select your experts.
+4. Submit your questions.
+5. Review and analyze their judgements.
+6. Aggregate judgements in a report.
+7. Communicate results.
 
 **Delphi**
 
-also known as the estimate-talk-estimate technique etc.
-Systematic and qualitative method of forecasting.
-by collecting opinions from a group of experts.
+also known as the estimate-talk-estimate technique (ETE). A systematic and qualitative method of forecasting by collecting opinions from a group of experts through several rounds of questions.
 
-9 Rounds of survey method are distributed.
+1. Estimates are initially provided anonymously by a group of experts.
+2. Next, the team of experts discusses the estimates and the providers of the highest and the lowest estimates have to "defend" their findings/ There must be a reason that they are outliers, they know something others may not know.
+3. FInally, a second set of estimates is provided anonymously. The final estimates are then averaged.
 
-**Estimates are initially provided anonymously.**
-1. Say: measures actual optimistic seriously
-2. Near others heard of experts discuss, the estimates,
-   and the provided of the highest and the lowest,
-   confidence of choice. Then findings.
-3. There must a second that they are outliers.
-   - they know something, otherwises, not knows.
+**Single-Band Delphi:**
 
-**Estimating has to be done anonymously. So
-estimates are not biased.**
+One set of estimates can be: 20, 15, 8.
+second series: 20,20,13.
+Then average is 48.
 
-**Single-Bound Delphi:**
-For simple estimates can be: 20,15,8
-second scale: 20,20,13.
-Three matches - is 48.
-
-project team ⇒ estimate ⇒ reflect ⇒ merge.
+Present item ⇒ Estimate ⇒ Reflect ⇒ Merge
 
 **Wide-Band Delphi (3 - points method):**
 
-For each task we need: optimistic, pessimistic and expected
-efforts.
+For each task we need: optimistic (O), pessimistic (P) and expected efforts (B).
 
-E= (O + 4*P + B)/6
+`E = (O + 4*P + B)/6`
 
-**Confidence interval:**
-for 95%: E = 7%* 5E
-SE = (P - O)/6
+Confidence interval:
+- for 95%: `E +/- 1.96*SE`
+`SE = |O-P|/6`
 
-- for 85%: E = A*43*5E
+- for 85%: `E +/- 1.44*SE`
 
-## Page 16 - Planning Poker & Stakeholder Survey
+## Planning Poker
 
-**Planning Poker**
+All participants are given an identical deck of cards, or chips, each with a different number.
 
-All participants are given an identical deck
-of cards, or things each with a different number.
+The sequence of the numbers recommended by Mike Cohn is: 0, 1, 2, 3, 5, 8, 13, 20, 40, 100.
 
-The sequence of the numbers recommended
-by Mike Cohn is: 0,1/2,1,2,3,5,8,13,20,40,100.
+Next, the Product Owner reads each task or User Story outlined to the group.
 
-Next, the Product Owner reads each task or
-User Story outlined to the group.
+Then it's a time for discussion. Participants describe how they envision handling the work, how many people they estimate would be involved, which skill sets will be required, an what if any obstacles slow the progress.
 
-Then it's a time for discussion. Participants
-describe how they changed, identifying the why.
-How much does whom Johnson? resulting the copy?
-Using spear solution believe demand? stakeholder.
-development step? All is organized, and users of demo
-obstacles slow the progress.
-
-After everyone has had their say, each person
-chooses a card in secret & holds on cards, represent
-their estimate.
-
-Everyone reveals cards at the same time, then they
-discuss among the previous, of. They highest and lowest
-are shared. Consensus if there is a big spread.
-They may know something others don't.
+After everyone has had their say, each person chooses a card in secret. Values on cards represent Story Points.
+Everyone reveals cards at the same time, then they discuss again. The providers of the highest and the lowest estimate have to "defend" their findings. They may know something others don't.
 
 We repeat the "poker" phase.
 
-If all players reveal the same card, then that number
-becomes the consensus.
+If all players reveal the same card, then that number becomes the consensus.
 
-**Planning Poker originated from Sideband States University:**
-- game framework encourages collaboration.
-- Consensus over hearing & one person feeling the estimate
-- Conversation uncovers valuable insights.
+Planning Poker originated from Wide-Band Delphi (according to the Sacramento State University):
+- game framework encourages collaboration,
+- consensus over having one person deciding the estimate,
+- conversation uncovers valuable insights.
 
-**Stakeholder Survey**
+## Stakeholder Survey
 
 Send a survey to people asking:
-- How important is it going to assist?
+- How long is it going to take?
 - How much is it going to cost?
 
-**Then we average it.**
+Then we average it.
 
-**Next to use ideas:**
-- Run the benchmark for the weight for prioritizing
-  and evaluation, is limited.
-- the features are generally disposed:
-- these are expensive & stakeholder.
-- different perspectives among stakeholders.
+**Good to use when:**
+- the time line and the budget for monitoring and evaluation is limited,
+- the stakeholders are geographically dispersed,
+- there are numerous stakeholders,
+- different perspectives among stakeholders,
 - stakeholders availability is limited.
 
-**Group stakeholders by:**
-- responsibility
-- impact
-- proximity
-- dependency
-- conservatism
+1. Group stakeholders by:
+- responsibility,
+- impact,
+- proximity,
+- dependency,
+- representation.
 
-**Design questionnaire:**
-- alternative collection method
-- design separate questionnaires for different groups  
-- distribute the questionnaire - those format dependence
-- establish deadlines layout
-- review and evaluate the form
-- test with a pilot
-- send out to stakeholders
+2. Design questionnaire:
+- deermine collection method,
+- design separate questionnaires for different groups,
+- determine the question response format (open/close),
+- establish flow and layout,
+- review and evaluate the form,
+- test with a pilot,
+- send out to stakeholders.
 
-**Get and evaluate the data:**
-- consider: we render, save summary, ethists
-- calculate: mean, median, standard deviation
+3. Get and analyse the data:
+- consider age, gender, socio-economic attribures,
+- calculate mean, median, standard deviation.
 
-**Present findings and recommend actions.**
+4. Present findings and recommend actions.
 
-**Follow - up.**
+5. Follow - up.
 
-**Engaging stakeholders diversity, perspectives, informed, builtin
-= high stakeholder and grow, above & collaboration.**
+Engaging captures diversity, perspectives, experience, builds up relationship and fosters culture of collaboration.
 
-## Page 17 - Bottom-up composite & SWOT Analysis
+## Bottom-up composite
 
-### Bottom-up composite
-- Ask multiple people to write estimates of:
-  - Best part of work
-  - Existing due estimates frontload
-  - Between due estimates between
-  - Design does this administration structure
-  - Designed with meetings
-  - QA with tests
+Ask multiple people to write estimates of their part of work:
+- frontend developers estimate frontend,
+- backend developers estimate backend,
+- infrastructure specialists do this with nfrastructure,
+- designers with mockups,
+- testers with tests.
 
-They are sum it up to make a composite out of those estimates.
+Then we sum it up to make a composite out of those estimates.
 
-As Create hierarchy, break-down, structure.
-1. Estimate elaborate, bind, narrative.
-2. Delegate, design each road
-3. Egg People estimates
+1. Create the work breakdown structure.
+2. Estimate resources and timeline
+3. Delegate task estimating.
+4. Aggregate estimates.
 
 Pros:
-- High level of accuracy
-- Over-use, shared and produced
-- Estimate, errors can be balanced
-- Better collaboration
-- Easy to use with different techniques
+- high level of accuracy,
+- risks are shared and reduced,
+- estimate errors can be balanced,
+- fosters collaboration,
+- can be used with different techniques.
 
 Cons:
-- Time consuming
-- Requires on elaborate detail
-- High risk of personal bias
+- time consuming,
+- depends on elaborate detail,
+- not sallable,
+- high risk of personal bias.
 
-### SWOT
+## SWOT
 
-**Strengths** - describes what an organization excels at and what separates it from the competition:
-- Above-trend social customer base, unique technical
-- Weaknesses - stop an organization from performing at its optimum level. These areas need to be improved so the organization doesn't lose ground to its competitors
+**Strengths** describes what an organization excels at and what separates it from the competition:
+- strong brand,
+- loyal customer base,
+- unique technology.
 
-**Opportunities** - refer to favorable external factors that could give an organization a competitive advantage:
-- If a car company discovers a new demographic that it hasn't served previously
+**Weaknesses** organization from performins at its optimum level. Areas where business needs to improve:
+- a weak brand,
+-  high level of debt,
+-   lack of capital.
 
-**Threats** - are factors that have the potential to harm an organization. If this can be anything, something as small as a supply-chain disruption could threaten a company's ability to meet its quarterly results - to disrupt when through
+**Opportunities** refer to favorable external factors that could give an organization a competitive advantage:
+- lower taxes,
+- new laws.
 
-1. Determine your objectives. Should be procedure introduced?
-2. Gather resources. Get all the data you understand it. Engage on team
-3. Complete ideas, collect input. Should list ideas per SWOT
+**Threats** are factors that have the potential to harm an organization. It this can be anything, starting with a climate (flood, drought) to rising cost of materials.
 
-**Strengths**
-1. What do we do well? 
-2. What resources do we have?
-3. What products are performing well?
+1. Determine your objectives. Should the product be introduced or not?
+2. Gather resources. Get all the data, understand it, choose a team.
+3. Compile ideas. Each participant should list ideas for **SWAT**.
 
-**Weaknesses**
-1. Where can we improve?
-2. What products are underperforming?
-3. Where are we lacking resources?
+| | | |
+| - |- |- |
+| **Internal Factors** | **Strengths**<br>1. What is our advantage?<br>2. What resources do we have?<br>3. What products are performing well? | **Weaknesses**<br>1. Where can we improve?<br>2. What products are underperforming?<br>3. Where are we lacking resources? |
+| **External Factors** | **Opportunities**<br>1. What new technology can we use?<br>2. Can we expand our operations?<br>3. What new segments can we test? | **Threats**<br>1. What regulations are changing?<br>2. What are competitors doing?<br>3. How are customer trends changing? |
 
-**Opportunities**
-1. What regulation we'd diversely?
-2. What are competitors doing?
-3. How are customer trends changing?
+4. Refine the ideas, gather thoughts and choose the best ones.
+5. Develop the strategy. Convert SWOT into a strategic plan.
 
-4. Refine the ideas, gather thoughts and choose best ones.
-5. Develop the strategy, Convert SWOT into a strategic plan.
-
-A SWOT analysis makes complex problems more manageable:
-- It requires additional consideration.
+- A SWOT analysis makes complex problems more manageable.
+- It requires additional consider.
 - Can be applied to almost every business question.
 - Leverages different data sources.
-- May be easy and does not to prepare.
+- May be easy and cheap to prepare.
 
-## Page 18 - SMART Goals
+## SMART Goals
 
-**Specific:** What needs to be accomplished? 
+**Specific:**
+- What needs to be accomplished? 
 - Who's responsible for it?
 - What steps need to be taken to achieve it?
 
-**Measurable:** Measure something to track the progress.
+**Measurable:** 
+- Measure something to track the progress.
 
-**Achievable:** Is this something we can successfully accomplish?
+**Achievable:**
+- Is this something we can successfully accomplish?
 
-**Relevant:** Why are we setting this goal?
+**Relevant:**
+- Why are we setting this goal?
 
-**Time-bound:** What's the time boundary when do we start and finish?
+**Time-bound:**
+- What's the time horizon?
+- When will the team start and finish?
 
-[THIS IS FIGURE: Small panda with bamboo]
+## INVEST for User Stories quality
 
-## Page 19 - INVEST (for User Stories) & User Stories
-
-### INVEST (for User Stories): quality
-
-**Independent:** Not dependent on others; work deliverable.
-**Negotiable:** Business for best priorities.
-**Valuable:** Provides obvious value criteria.
-**Estimable:** Allows clear size estimation.
-**Small:** Sized for the team - appropriate.
+**Independent:** Not dependent on other work deliverable.
+**Negotiable:** Allows for best priorities.
+**Valuable:** Provides working functionality.
+**Estimable:** Allows clear work estimates.
+**Small:** Sized for the team Sprint.
 **Testable:** Can be measured to ensure it meets customer expectations.
 
-### User Stories
+## User Stories
 
 User Story is a Product Backlog Item that consists of:
-- = Epic
-- = acceptance criteria
-- = dialogue/conversation
+- a card,
+- acceptance criteria,
+- dialogue/conversation.
 
-User stories are short giving descriptions of a feature told from the perspective of a person who desires the new capability, usually a user or customer of a system.
+User stories are short, simple descriptions of a feature told from the perspective of a person who desires the new capability, usually a user or a customer of a system.
 
-"As an [user] I'd like [an action] so I want [some goal]"
+"As a `[user]`,  
+I'd like `[an action]`,  
+so `[value]`."
 
-"As a customer of an online store 'I' will 'like' to be able to login to the system to have access to information dedicated only to me at."
+"As a customer of an online store, I would like to be able to log in to the system to have access to information dedicated only to me."
 
-**Epics:**
-- User-centric development - they keep the focus.
-- Encourage end-to-end ownership.
-- Clarity and Communication - they provide better understanding of Stakeholder needs.
-- Flexibility - they are often useful consideration.
-- Business involvement - they help in directing his involvement about their needs.
-- Prioritization and Planning - they help in prioritizing features based on how factors such as their business impact/ROI.
+**Pros:**
+- User-centric development - they keep the focus on the User and his needs.
+- Clarity and Communication - they provide a clear understanding of User's needs.
+- Flexibility - they are open to discussion and can evolve as more is learned about User's needs.
+- Prioritization and Planning - they help in prioritizing features based on User value and in iterativve planning.
 
 **Best practices:**
 - Be concise and specific.
 - Involve stakeholders.
-- Focus focus criteria.
+- Acceptance Criteria.
 - Iterative review.
+
+<to be continued 27.06.2026>
+
+
+
+
 
 ## Page 20 - Acceptance Criteria & Definition of Ready
 
