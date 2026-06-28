@@ -719,7 +719,7 @@ Intent-based leadership aims to create an environment where team members feel va
 - people have different starting points,
 - get support executive leaders.
 
-![Intent-based leadership](intent-based-leadership.png)
+![Intent-based leadership](assets/intent-based-leadership.png)
 
 ## Evidence Based Management
 
