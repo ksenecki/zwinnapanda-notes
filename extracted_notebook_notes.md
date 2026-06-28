@@ -622,149 +622,164 @@ so `[value]`."
 - Acceptance Criteria.
 - Iterative review.
 
-<to be continued 27.06.2026>
+## Acceptance Criteria & Definition of Ready
 
+Conditions that must be satisfied for a product, user story, or increment of work to be accepted.
 
+While not a part of the Scrum Guide, Acceptance Criteria can be used by teams to improve the quality of Product Backlog Items.
 
+Usually a set of statements. These statements should be:
+- clear (everyone understands them),
+- concise (there is no abmiguity),
+- testable and verifiable,
+- focused on providing customer-delighting results.
 
-
-## Page 20 - Acceptance Criteria & Definition of Ready
-
-### Acceptance Criteria
-
-Conditions that must be satisfied for a product/user story or increment of work to be accepted.
-
-While not a part of the Scrum Guide, AC can be used by teams to improve the quality of Product Backlog.
-
-Usually:
-- Set of statements; These statements should be:
-- Specific (testable, achievable, from)
-- Concise (short to the point)
-- Testable and verifiable
-- Focused on providing customer-delighting results
-
-NOT "HOW" BUT "WHAT"!
+NOT ~~"HOW"~~ BUT "WHAT"!
 
 Users can pay with Google Pay at checkout.
 
-- Installed: a WordPress plugin that allows you to create a checkout page.
+~~Installed: a WordPress plugin that allows you to create a checkout page.~~
 
 **Defining Acceptance Criteria include:**
-- discussions with customers or clients
-- discussions with stakeholders
-- analyze the product backlog refinement
-- during the Sprint Planning
-- by leaving Sprint intentions;
-- gather behavioral customer or end-user feedback.
+- discussions with customers or clients,
+- discussions with stakeholders,
+- during the product Backlog Refinement,
+- during the Sprint Planning,
+- in team brainstorming,
+- after evaluating customer or end-user feedback.
 
-**Example for an e-called paper bill statement:**
-- displays - amount, due
-- displays - due date  
-- displays - people late fee
-- always need to login, call and pay easily.
+**Example for an e-mained water bill statement:**
+- displays amount due,
+- displays due date,  
+- displays possible fee late,
+- allows user to log in and pay easily.
 
-### Definition of Ready
+## Definition of Ready
 
 Used to determine whether work on a task is ready to be started.
 
-Before teams begins a task or User Story in a Sprint, the whole team had agreed and understood:
-- by team members.
+Before teams assign a task or User Story in a Sprint, if must be sufficiently well described and understood by team members.
 
 **Standard Definition of Ready should include:**
 - Is the task actionable? Does the team know what to do?
 - Is the task clear?
-- Is the task believable? What is the business value?
+- Is the task valuable? What is the business value?
 - Has the team estimated the task?
-- Does case its acceptance criteria?
-- What case is complete?
+- What are its acceptance criteria?
+- What makes it complete?
 
 **Example:**
-- User story has business value
+- User story has business value.
 - User story has been estimated by dev team.
 - User story is clear and well defined.
-- User story is from achievable within a sprint.
+- User story is achievable within a Sprint.
 - User story is measurable and testable upon completion.
 - User story dependencies have been identified.
 
-## Page 21 - Definition of Done & Intent-Based Leadership
-
-### Definition of Done
+## Definition of Done
 
 It is a list that tells us when a task in our project is completely finished.
 
-All critical, we make sure every piece of work OR DO meets the quality we want for that product.
+It is like a checklist to make sure every piece of work we do meets the quality we want for our product.
 
-**When task meets the Definition of Done, it is added to the increment.**
+**When task meets the Definition of Done, it is added to the Increment.**
 
 **DoD example:**
-1. Issue is estimated
-2. Code is refactored
-3. Unit tests have been added
-4. Documentation has been updated  
-5. Known bugs fixed
-6. Acceptance criteria met
+1. Issue is estimated.
+2. Code is refactored.
+3. Unit tests have been added.
+4. Documentation has been updated.
+5. Known bugs fixed.
+6. Acceptance Criteria met.
 
-Following DoD makes sure our software is in a good quality and works well. No matter who says on it.
+Following DoD makes sure our software is in a good quality and works well, no matter who says on it.
 
-### Intent-Based Leadership
+## Intent-Based Leadership
 
-Leadership concept that is in line with our values, culture and goals. It should help us to find a common way as how we communicate with each other.
+Leadership concept that is in tune with our values, culture and goals. It should help us to find a common way as how we communicate with each other.
 
-**The idea is giving; is nothing new but the concept is helpful in being very concrete in its everyday implications.**
+The idea in general, is nothing new but the concept is helpful in being very concrete in its everyday implications.
 
-Intent-based leadership focuses on empowering team members by giving them the authority and autonomy instead of top-down command and control leadership where the leader makes all the decisions and issues orders; Intent-based leadership encourages leading to communicate with team members each goals, work and objectives; Their collective intelligence and pipeline of the entire team!
+Intent-based leadership focuses on empowering team members by giving them the authority and responsibility to make decisions. Instead of top-down command-and-control leadership where the leader makes all the decisions and issues orders, intent-based leadership encourages leaders to communicate their overall intentions and goals, and then allows their team members to determine how to achieve these objectives.
+
+**Key principles:**
+- Empowerment and trust.
+- Clear intent and goals.
+- Decentralize decission making.
+- Continous learning and development.
+- Collaboration and communication.
+- Ownership and accountability.
+
+Intent-based leadership aims to create an environment where team members feel valued, motivated and capable of contributing to the organization's goals. It promotes a culture of engagement innovation, and high performance by leveraging the collective intelligence and expertise of the entire team.
 
 **IMPORTANT:**
-- System, thinking, approach.
-- Cross functional teams.
-- Mixed one culture tangibly.
-- People have difficult buy-in processes.
-- Get support for executive leaders.
+- system thinking approach,
+- cross-functional teams,
+- involve and engage people,
+- people have different starting points,
+- get support executive leaders.
 
-[THIS IS FIGURE: Small graph showing competence and clarity relationship]
+![Intent-based leadership](intent-based-leadership.png)
 
-**First, you know competence and clarity of effort.**
+## Evidence Based Management
 
-## Page 22 - Evidence Based Management & Agile Manifesto
-
-### Evidence Based Management
-
-**Measure, manage and increase the value from your product delivery by outcomes rather than outputs.**
+Measure, manage and increase the value from the product delivery.
+Improve the outcome, reduce ris, and optimize.
 
 **Evidence:**
-- Unrealized value: customer satisfaction gap; market potential
-- Current value: & employee satisfaction; revenue, customer; People, process; new innovation; invest by repair
-- Ability to innovate: ; prod modems; Trends; defects rate
+- Unrealized value: customer satisfaction gap, market potential.
+- Current value: employee satisfaction, NPS, revenue per employee,
+- Time to Market: release frequency, mean time to repair,
+- Ability to innovate: prod incidents, trends, defects rate.
 
 **Goals:**
-- Immediate
-- Intermediate
-- Strategic: test, service, test, relate
+- Immediate,
+- Intermediate,
+- Strategic: service cost ratio.
 
 **Empiricism:**
-- Change what you measure
-- Identify goals
-- chart
+- Change what you measure.
+- Change goals.
+- Start!
 
-**SAFe looks at key value drivers: Defined measures 4 years, outcome and get inventions based on thresholds, to key indicators, ability to deliver business value.**
+EBM looks at Key Value Areas. Defined measures wil lvary by organizatio nand all 4 areas contribute to an organizations ability to deliver business value.
 
-**Current value - measures Value delivered in customers or users today**
+**Current value** - measures Value delivered to customer or user today.
 
-**Unrealized value - measures value that could be realized by meeting all potential needs.**
+**Unrealized value** - measures value that could be realized by meeting all potential needs of the customer or user.
 
-**Ability to Innovate - Measures the ability to deliver new capabilities that might better serve customers or users needs.**
+**Ability to Innovate** - measures the ability to deliver a new capability that might better serve a customer or user needs.
 
-**Time to market - measures the ability to quickly deliver new capabilities, learning capability, or services.**
+**Time to market** - measures the ability to quickly deliver new capability, service, or product.
 
-**Following SAFe principles Improving the organization: there no quality and no matter how sort your delivery, ties you optimize your organization there needs to be trust between teams.**
+## Agile Manifesto
 
-### Agile Manifesto
+We are uncovering better ways of developing software by doing it and helping others do it.
 
-We are uncovering better ways of developing software by doing it and helping others do it. Through this work we have come to value:
-
-**Individuals and interactions** over process and tools Working software over comprehensive documentation Customer collaboration over contract negotiation **Responding to change** over following a plan.
+Through this work we have come to value:
+- **individuals and interactions** over process and tools,
+- **working software** over comprehensive documentation,
+- **customer collaboration** over contract negotiation,
+- **responding to change** over following a plan.
 
 **That is, while there is value in the items on the right, we value the items on the left more.**
+
+**Agile Principles**
+
+1. Our highest priority is to satisfy the customer through early and continuous delivery of valuable software
+2. Welcome changing requirements, even late in development. Agile processes harness change for the customer's competitive advantage.
+3. Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
+4. Business people and developers must work together daily throughout the project.
+5. Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
+6. The most efficient and effective method of conveying information to and within a development team is face-to-face conversation.
+7. Working software is the primary measure of progress.
+8. Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely.
+9. Continuous attention to technical excellence and good design enhances agility.
+10. Simplicity--the art of maximizing the amount of work not done--is essential.
+11. The best architectures, requirements, and designs emerge from self-organizing teams.
+12. At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly. 
+
+<to be continued 28.06.2026>
 
 ## Page 23 - Scrum Framework
 
