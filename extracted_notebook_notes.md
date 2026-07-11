@@ -588,12 +588,12 @@ Cons:
 
 ## INVEST for User Stories quality
 
-**Independent:** Not dependent on other work deliverable.
-**Negotiable:** Allows for best priorities.
-**Valuable:** Provides working functionality.
-**Estimable:** Allows clear work estimates.
-**Small:** Sized for the team Sprint.
-**Testable:** Can be measured to ensure it meets customer expectations.
+**Independent:** Not dependent on other work deliverable.  
+**Negotiable:** Allows for best priorities.  
+**Valuable:** Provides working functionality.  
+**Estimable:** Allows clear work estimates.  
+**Small:** Sized for the team Sprint.  
+**Testable:** Can be measured to ensure it meets customer expectations.  
 
 ## User Stories
 
@@ -779,25 +779,23 @@ Through this work we have come to value:
 11. The best architectures, requirements, and designs emerge from self-organizing teams.
 12. At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly. 
 
-<to be continued 28.06.2026>
-
-## Page 23 - Scrum Framework
-
-### Scrum 
+## Scrum 
 
 A lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.
 
-**Product-Done: orders the work into a Product Backlog 2.The Scrum Team transforms a selection into an Increment of during the Sprint.**
+1. A Product Owner orders the work into a Product Backlog.
+2. The Scrum Team turns selected work into an Increment of value during the Sprint.
+3. The Scrum Team and its stakeholders inspect the results and adjust for the next Sprint.
+4. Repeat.
 
-3.The Scrum Team and its stakeholders inspect the results and adjust for the next Sprint.
+"Scrum is like your mother-in-law, it points out all your faults."
 
-4.Repeat.
+"~75% of those organizations using Scrum will not succeed in getting benefits they hope from it."
 
-"Scrum is like your mother. It can tell people out all your faults."
-
-"15% of those organizations using Scrum will get succeed in getting absolute or failing themselves know it."
-
-[THIS IS FIGURE: Scrum framework diagram showing roles (Product Owner, Scrum Master, Developers), events (Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective), and artifacts (Product Backlog, Sprint Backlog, Increment)]
+### Pillars
+- Transparency
+- Inspection
+- Adaptation
 
 ### Values:
 - Commitment
@@ -808,61 +806,86 @@ A lightweight framework that helps people, teams and organizations generate valu
 
 ### Accountabilities:
 - Developer
-- Product Owner/Scrum Master
+- Product Owner
 - Scrum Master
 
-**Events:** Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective
+### Events
+- Sprint (2-4 weeks)
+- Sprint Planning (up to 8 hours)
+- Daily Scrum (15 minutes)
+- Sprint Review (up to 4 hours)
+- Sprint Retrospective (up to 3 hours)
 
-**Definition of Done**
-Product Backlog, Sprint Backlog Increment
+| Artifact | Commitment |
+|---|---|
+| Product Backlog | Product Goal |
+| Sprint Backlog | Sprint Goal |
+| Increment | Definition of Done |
 
-## Page 24 - Kanban Metrics & Kanban vs Scrum
+## Kanban
 
-### Kanban metrics
+Kan - sign
+Ban - board
 
-**Lead Time measures: the time from when you add a request to the board to when queued orders.**
+Kanban is a management method or approach that should be applied to an existing process or way of working.
+It is never Kanban vs other framework. It is more like kanban + other framework.
 
-The team marks the task as complete the cycle Time: begins in progress while a complex request until team completes within & specific time frame.
+### Principles (change management)
+- Start with what you do now.
+- Agree to pursue improvement through evolutionary change.
+- Encourage acts of leadership at all levels.
 
-**Throughput quantifies the number of finished units items.**
+### Principles (service delivery)
+- Understand and focus on customer needs and expectations.
+- Manage the work, let people self-organize around it.
+- Regularly review the network of services and its policies in order to improve outcomes.
 
-Team completions within a specific time frame.
-Little's Law of Speed!
+### Practices
+- Visualize (flow, risk, process).
+- Limit work in progress.
+- Manage flow.
 
-**Work-in-Progress: represents the number of task currently unit area each described.**
+### Why?
+- Sometimes time-boxes may not work.
+- Easy to integrate with other frameworks.
+- No need to change organizational structure.
+- Minimal entry level.
 
-Team beginnings & tasks until team completes & where self-starts.
+### How to start?
+1. Map current process.
+2. Start simple
+3. Improve over time.
 
-Leading indicators - measures incorrectly; considerable; forming when we engage; problematic; moving; attitude [etc; serious] & graphic [low guiding / to changes].
+**Don't push too hard. Pull.**
 
-Lagging indicators: measures typically; Pageview; monitor; primary; describe, profitability.
+## Kanabn Metrics
 
-**WIP => Leading indicator; Cycle Time:**
-- tell WIP counts we apply predictive traits.
+**Lead Time** measures the time from when you add a new task to the board to the point where the team marks the task as complete.
+**Cycle time** zooms in on the "active work" ohase, measuring the time between when a team member starts a task and when they complete it.
+**Work-inProgress** represents the number of tasks currently "active" or "in progress".
+**Throughput** quantifies the number of tasks or work items team completes within a specific time frame (day, week, Sprint).
 
-**WIP => Lagging indicator; CFT:**
+## Kanban + Scrum
 
-**Throughput => Lagging indicator; Playbook (workflow):**
-- tasks flow => Lagging indicator; PrePost (workflow)**
+### According to Yeret Yuval
+| metric \ event | Sprint Planning | Daily Scrum | Sprint Review | Sprint Retrospective |
+|---|---|---|---|---|
+| Cycle Time |  |  | also | key |
+| Throughput | key |  | key | key |
+| Work in Progress | could be if > 1 | key | also | key |
+| Work item aging | also | key | also (if item is not finished) | also |
 
-### Kanban vs Scrum
+**Leading indicators** allow us to analize many situations we can end up it (prediction).
+**Lagging indicators** help us to analize the past so we can learn and make better decissions in the future. We can make some forecasts but we cannot change the past.
 
-| Metric    | Sprint | Daily | Sprint | Sprint |
-|-----------|--------|-------|---------|---------|
-| Event     | Planning| Scrum | Review | Retro |
-| Cycle Time| Key    |       | Key    | Key    |
-| Throughput| Key    |       | Key    | Key    |
-| Work in Progress (WIP)| Also | Key  | Also  | Key    |
-| Dependencies| Also | Key  | Also  | Also   |
+**WIA** => Leading indicator of Cycle Time. If WIA grows then Cycle Time grows as well.
+**WIP** => Lagging indicator of the Cycle TIme.
+**Throughput** => Lagging indicator of the workflow.
+**Cycle Time** => Lagging indicator of the workflow.
 
-Leading indicators; measures; inspectable; forming using we engage; problematic; moving; attitude [etc; curious] & graphic [low guiding / to change]; lagging indicators; measures; aptly; organisation; performance; profitability.
+<to be done 11.07.2026>
 
-**WIP => Leading indicator; Cycle Time:**
-- tell WIP counts we apply predictive traits.
 
-**WIP => Leading indicator; CFT:**
-
-**Throughput => Lagging indicator; Playbook (workflow):**
 
 ## Page 25 - Swarming & VUCA Framework
 
