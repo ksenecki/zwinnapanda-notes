@@ -752,6 +752,98 @@ EBM looks at Key Value Areas. Defined measures wil lvary by organizatio nand all
 
 **Time to market** - measures the ability to quickly deliver new capability, service, or product.
 
+**Activities** - things that people in organization do, such as perform work, go to meetings, have discussions, write code, create reports.  
+
+**Outputs** - things that organization produces, such as product releases (including features), reports, product reviews.  
+
+**Outcomes** - desired things that a customer or a user of a product experiences. They represent some new or improved capability that the customer or user was not able to achieve bevore.
+
+### Key Value Measures
+
+#### Current Value
+- Revenue per employee.
+- Product cost ratio.
+- Employee satisfaction.
+- Customer satisfaction.
+- Customer usage index.
+
+#### Unrealized Value
+- Market share.
+- Customer or user satisfaciton gap.
+- Desired customer experience or satisfaction.
+
+#### Time-to-market
+- Build and integration frequency.
+- Release frequency.
+- Release stabilizaiton period.
+- Mean time to repair.
+- Customer cycle time.
+- Lead time.
+- Lead time for changes.
+- Deployment frequency.
+- Time to restore the sevice.
+- Time-to-learn.
+- Time to remove impediment.
+- Time-to-pivot.
+
+#### Ability to Innovate
+- Innovation rate.
+- Defect trends.
+- On-product index.
+- Installed version index.
+- Technical debt.
+- Production incident count.
+- Active product (code) branches.
+- Time spent merging code between branches.
+- Time spent context switching.
+- Change failure rate.
+
+### Evidence Based Portfolio Management
+
+Source of waste:  
+1. Solutions are disconnected from outcomes.
+2. Estimates are based on conjectures (assumptions).
+3. People are trapped by dictated solutions and coerced estimates.
+4. Solutions ade crippled by early lock-in.
+5. Organizations are crippled by infrequent, exhaustive, and exhaustive planning.
+6. Risks are amplified by delay and denial.
+
+### EBM Portfolio Management Prinfiples
+
+1. Experimenting beats comprehensive planning.
+2. Making smaller bets reduces avoidable loss.
+3. Working on fewer things at a time finishes them faster.
+
+### The Innovation-Investment Cycle
+![Innovation-Investment Cycle](assets/innovation-investment-cycle.png)
+
+**Define and refine goals.**
+Evidence Based Management focuses on four kind of measures: Unrealized Value, Current Value, Time-to-Market, Ability-to-Innovate.
+Goals should target closing a gap between Current Value and Unrealized Value.
+Goals should be strategic and measurable.
+Goals will continously evolve.
+Goals need to be continuously ordered and re-evaluated.
+
+**Examine and abandon excess WiP.**
+Eliminate all work that you can't connect to your goals.
+
+**Propose experiments.**
+Utilize "bottom-up intelligenece".
+We need:  
+- the goal toward which the experiment is working,
+- the groups of people that the experiment is targeting, and the outcomes the experiment hopes to improve for them,
+- the thing that experiment is going to produce,
+- the measures and values that will show that the outcomes were improved.
+
+**Evaluate proposals.**
+Working together, executives responsible for guiding investments, and the teams who make proposals, ecaluate where organization should "place it's bets". Usually 1-4 week for Proof of Concept.
+
+**Run experiments.**
+Just Scrum.
+
+**Evaluate progress towart goals.**
+Based on the information gained by running experiments and delivering product increments to customers, as well as new evidence, executives and teams look at the results they achieved to collecively decide if they should keep going down the path described by the product roadmap, to adapt the roadmap, or to adapt the goal. With these adaptations, the investment cycle begins again.
+
 ## Agile Manifesto
 
 We are uncovering better ways of developing software by doing it and helping others do it.
@@ -883,179 +975,67 @@ It is never Kanban vs other framework. It is more like kanban + other framework.
 **Throughput** => Lagging indicator of the workflow.
 **Cycle Time** => Lagging indicator of the workflow.
 
-<to be done 11.07.2026>
+## SWARMING
 
-
-
-## Page 25 - Swarming & VUCA Framework
-
-### SWARMING
-
-In the agile context it is a collaborative approach where team members with the necessary skills and focus to complete task. It is promoting continuous flow and team members...
-
-Helps with maintaining a steady workflow and ensures teams effectively deliver results to receivers "in iteration Great for reducing or to generally. Work-in-Progress limits.
+In the agile context, it is a collaborative approach where team members with the necessary skills join forces to complete task that is proving challenging for a single team member.  
+Helps with maintaining a steady workflow and ensures timely delivery.  
+Great for Kanban as it upholds Work-in-Progress limit.
 
 ### Example:
-- Backlog
-- Selected User Story
-- Team Swarming
+![Swarming Example](assets/swarming-example.png)
 
-Developers, Testers, Business Analysts
-Code Implementation, Testing, Requirement Analysis
+Flexible.
+Team based.
+Encourages collaboration.
+Maintains workflow and delivery schedules.
 
-**User Story Completion**
+There is we all-in-one solution. Teams have to work on their own swarming approach.
 
-**Flexible:**
-Team-based Encourage collaboration;
-Necessary verification and delivery schedules.
+## VUCA (Volatility, Uncertainty, Complexity, Ambiguity)
 
-There is we all-in-one solution. Teams have to adapt to tasks them, situations. Emphasize.
+**Volatility** haracterizes the rapid and unpredictible nature of change.  
+**Uncertainty** denotes the unpredictability of events and issues.  
+**Complexity** describes the interwined forces and issues, making cause-and-effect relationships unclear.  
+**Ambiguity** points to the unclear realities and potential misunderstandings stemming from mixed messages.
 
-### VUCA Framework
+The **VUCA** framework provides a lens through which organizations can interpret their challenges and opportunities. It emphasizes strategic foresight, insight, and the behavior of entities within organizations. Furthermore, it highlights both systemic and behavioral failures often associated with organizational missteps.
 
-**VUCA (Volatility, Uncertainty, Complexity, Ambiguity)**
-
-**Volatility:** The nature of change: unstable
-- nature of change
-
-**Uncertainty:** Degree of unpredictability
-- complexity describes the interconnected forces and issues working
-- cause great effort, relationship, unclear,
-- consequences; pressure; systems from mixed messages  
-
-**Ambiguity:** means to lack causal relationships
-- misunderstandings stemming from mixed messages
-
-**The VUCA Framework provides a lens through which organizations learn to interpret their challenges.**
-It enables them to respond correctly, proactively, thoughtfully, agilely, and both external factors that allow them to remain and develop.
-
-Furthermore, it highlights both systematic and behavioral features, often associated with dysfunctional mistakes.
-
-**VUCA shapes organization's ability to:**
-1. Anticipate the issues that shape the conditions of success.
-2. Understand the repercussions of particular issues and actions
+### VUCA shapes organization's ability to:
+1. Anticipate the key issues that emerge.
+2. Understand the repercussions of particular issues and actions.
 3. Appreciate how variables interrelate.
-4. Prepare for alternative realities and challenges.
-5. Interpret and tackle potential opportunities.
+4. Prepare for diverse scenarios and challenges.
+5. Interpret and tackle pertinent opportunities.
 
-**Counter-Volatility with Vision:**
-Accept and embrace change; don't resist;  
-Avoid a strong compelling statement of team objectives and values; good design a clear, shared vision of the future;
+### Counter-Volatility with Vision
+Accept and embrace change, don't resist it. Create a strong, compelling statement of team objectives and values, and develop a clear, shared vision of the future.
 
-**Meet Uncertainty with Understanding:**
-Listen and look around; Analyze and interpret business and competitive intelligence; stay up front with industry news;
+### Meet Uncertainty with Understanding
+Pause to listen and look around. Analyze and interpret business and competitive intelligence. Stay up to date with industry news.
 
-**React to Complexity with Clarity:** 
-Communicate clearly, develop, focus and promote collaborative solutions;
+### React to Complexity with Clarity
+Communicate clearly. Develop teams and promote collaboration.
 
-**Fight Ambiguity with Agility:**
-Simplicity; adaptability, and agility; Plan ahead but be ready to offer. Upsize first, develop, and promote people performance in VUCA environments. Lead team to embrace control; These ...
-Embrace ideas without respect from members who demonstrate using, understanding, clarity, and agility.
+### Fight Ambiguity with Agility
+Promote flexibility adaptability and agility. Plan ahead but be ready to alter plans. Hire, develop and promote people who thrive in VUCA environment. Lead teams but do not control them. Embrace "ideas" culture. reward team members who demonstrate cision, understanding, clarity, and agility.
 
-## Page 26 - Evidence-Based Management Portfolio
+### Outcome Based Product Release Roadmap
 
-### Evidence Based Management - portfolio
+| Release | Goal | Beneficiares | Target Outcome | Evidence Target | Threshold |
+|---|---|---|---|---|---|
+| release name or number | reference to goals as described in goal backlog | list of groups of people release is targeting | list descriptions of targeted groups desired outcomes | what will be measured, and what values will indicate that targeted outcome has been achieved | measurement threshold, e.g +/- 10% |
 
-**Activities** - things that people in organization: do
-   such as performed work jobs to meetings,
-   - reports, surveillance work for report
+During the Innovation Investment Cycle, Product Teams propose changes to their roadmap. When they propose experiments, and based on the results of their experiments, they adjust their roadmap accordingly.
 
-**Outputs** - things that organizations produce or such  
-   as product releases (including features); reports,
 
-**Outcomes** - desired things that a customer or a user  
-   of a product's experience; They represent some 
-   Metric or Improved capability; They also serve as 
-   or user validation before.
+<to be continued 12.07.2026>
 
-### Key Value Measures & Evidence
 
-**Current Value:**                    **EVIDENCE; UNHEARD
-- Revenue per employee                ADS:**
-- Product cost ratio
-- Employee satisfaction
-- Customer satisfaction
 
-**Unrealized Value:**                 **GETTING STARTED**
-- Market share
-- Customer or employee satisfaction gap
-- Desired customer experience or satisfaction
+## Risk Management
 
-**Time-to-market:**
-- Build and integration frequency
-- Release frequency
-- Release stabilization period
-- Mean time to repair
-- Customer cycle time
-- Lead time
-- Validated lines for changes
-- Deployment frequency
-- Time to restore service
-- Time to learn
-- Time to remove impediment
-- Time to pivot
 
-**Ability to innovate**               **GETTING DIGITAL**
-- Feature usage rate
-- Defect trends
-
-### The Innovation Investment Grade
-   
-                Creative Exit      Process
-                Success <--    --> Performance
-                Excess INF         Goals
-                    |
-Define          <--- Evaluate
-and Define          Progress, Based ← Experiments
-Goals               Goals
-
-                    ↓
-                Evaluate
-                Progress, Based ← Run
-                Goals          Experiments
-
-## Page 27 - Goals and Strategic Approach
-
-**Define your higher goals:**
-- Rely on causes on key set of measures: UV, CV, T2M, A2I
-- Goals should be target, desiring concise per balances.
-- Goals should be strategic and memorable.
-- Goals should be quantifiable. Clearly.
-- Goals need to be continuously modified end to predicted.
-
-**Economic Goal Planning Exercise:**
-Eliminate all work that you can't connect to your goals.
-
-**Service Expansion:**
-Mining bottom up intelligence.
-- Set work forward which the experiment is working.
-- They groups of people direct the experiment, belonging.
-- In the external, the experiments open to beyond.
-- The things that experiment is going to produce.
-- The measures and values that will know their end.
-- Our actions were improved.
-
-**Strategic Oversight:**
-Working together, execution responsible for guiding investments, 
-and the teams who make people, evaluate where organization 
-keeps must take to safely. Business plan.
-
-**Goal Opportunities:**
-Local scenarios.
-
-**Evaluative Approach:**
-Fixed on how information gained by running experiment 
-and delivering Product increments to customers, as well as 
-make 3 made interpretation customers and the teams look at the teams.
-
-## Page 28 - Outcome-Based Roadmaps
-
-**Outcome-based Roadmap:**
-Performing the investment while the cycle, Product, teams progress 
-deliverables. A skills team product.
-NextMove by goals & their track map by achieving or U.S.P learnings & features.
-Packages. Technology. standpoint.
-Information. troubleshooting & disciplinary problem.
+## Value Stream Mapping (Lean)
 
 **Scope out your VSM:**
 An Formal & end service map
