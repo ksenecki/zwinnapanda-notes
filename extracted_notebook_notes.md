@@ -1027,65 +1027,272 @@ Promote flexibility adaptability and agility. Plan ahead but be ready to alter p
 
 During the Innovation Investment Cycle, Product Teams propose changes to their roadmap. When they propose experiments, and based on the results of their experiments, they adjust their roadmap accordingly.
 
-
-<to be continued 12.07.2026>
-
-
-
 ## Risk Management
 
+Systematic process of identifying, assessing, and mitigating threats or uncertainties that can affect your organization.
+
+1. Identify and analyze the risk.
+2. Review possible solutions.
+3. Implement the solution.
+4. Check and make changes.
+5. Take an action.
+
+**Three main causes of risks:**
+- pressures due to **growth** - accelerated rate of expansion that makes staffing or industry gaps more harmful to your business,
+- pressures due to **culture** - executive resistance and internal competition can cause problems,
+- pressures due to **information management** - information is a key to effective leadership, gaps in performance measures can result in decentralized decision-making.
+
+**Strategic risks:**
+- operational risk - internal, operational errors interrupt products and services flow,
+- asset impairment risk - company's assets lose a significant portion of their current value, e.g. losing a manufacturing plant due to a natural disaster,
+- competitive risk - changes in the competitive environment can interrupt your organization's ability to create value and differentiate its offerings,
+- franchise risk - organization's value erodes because stakeholders lose confidence in its objectives.
+
+**Risk management is important because:**
+- it protects the organization's reputation,
+- minimizes losses,
+- encourages innovation and growth,
+- enhances decision-making.
 
 ## Value Stream Mapping (Lean)
 
-**Scope out your VSM:**
-An Formal & end service map
-by VSM. Learnings & features
-Problem journey:
-- Categories. lean learnings.
-- Product teams progress.
+Used to identify and remove or reduce "waste" in a value stream.
 
-Intersection:
+**Wastes:**
+- transport,
+- inventory,
+- motion,
+- waiting,
+- overproduction,
+- overprocessing,
+- defects,
+- unused skills.
 
-Information:
-     Product    External
-     Control    Organism
-       |           |
-       v           v
-Supplier   Product/services → Supply/Screening
+**Scope out your Value Stream Mapping**
+1. Form a team and create a map.
+2. Value Stream Mapping Planning - Kaizen.
+3. Process family.
+4. Identify similarities.
+5. Current state map.
+6. Start with a template.
+7. Future state map.
+8. Value Stream Mapping Plan.
 
-**What:** - what works described
-- Easy to understand
-- Lean maintenance
-- Flexible so priorities change
+The team creates a current state map by capturing the actual condition of the value stream's material and information flow.
 
-**Weaknesses:**
-- Timelines and features are not explicitly called out.
-- If its not Traditional roadmap so complicated available
-- for stakeholders to get used to it.
-- not useful in benefit
-- too simple in infrastructure less useful for developers
+Next, the team draws a future state map: a target image of how material and information should flow through the value stream.
 
-## Page 29 - NOW/NEXT/LATER & Outcome oriented
+![Value Stream Mapping flow](assets/value-stream-mapping-1.png)
 
-**NOW/NEXT/LATER (Outcome oriented):**
-Focuses on looking at what's important to developing 
-what is deciding vs just executing.
+![Value Stream Mapping](assets/value-stream-mapping-2.png)
+Lead time ladder.
 
-**LATER:**
-**NEXT:**
-**NOW:**
+Production lead time 11 days.  
+Processing time 10 minutes.
+
+## Goal Oriented Roadmap (Outcome oriented)
+
+High level strategic plan describing how the product is likely to evolve over the coming months.
+
+| Item | Definition |
+|---|---|
+| **Date**<br>The release date<br>or a timeframe. | When will the goal be met. |
+| **Name**<br>The name of the new<br>release. | If meeting the goal results in a new<br>major release or product version,<br>what will it be called. |
+| **Goal**<br>The benefit the product<br>should offer. | What outcome should be achieved or which<br>specific benefit should be offered?<br>Why is the product being developed. |
+| **Features**<br>The high-level features<br>necessary to meet the goal. | What output is required to achieve<br>the desired outcome and meet the goal? |
+| **Metrics**<br>The metrics to<br>determine if the goal<br>has been met. | How do you know that the goal has been met? |
+
+**Example**
+
+Date: 1st quarter.
+Name: MVP.
+Goal: Acquire an initial user base.
+Features: Healthy eating dashboard.
+Metrics: Be in the top 15 diabetes apps six weeks after launch.
+
+**Outcome = Value**
+**Output = Feature**
+
+## Now / Next / Later (Output oriented)
+
+Focuses on what's important right now and adjusts what's coming up as we ship.
+
+![Now Next Later](assets/now-next-later.png)
 
 **Strengths:**
-- Easy to understand
-- Lean maintenance
-- Flexible so priorities change
+- Easy to understand.
+- Low maintenance.
+- Flexible as priorities change.
 
 **Weaknesses:**
-- Timelines and features are not explicitly called out.
-- If its not Traditional roadmap so complicated available
-- for stakeholders to get used to it.
-- not useful in benefit
-- too simple in infrastructure less useful for developers
+- Timelines and features are not explicitly laid out.
+- It is not a "traditional" roadmap, so stakeholders may take a while to get used to it.
+- Not useful in Waterfall.
+- No details, so less useful for developers.
+
+## Product Management Vacuum
+
+Lack of effective product management.
+
+Causes:
+- absence of a product manager,
+- ineffective product manager,
+- lack of clear vision and strategy,
+- communication breakdowns,
+- decision-making gaps.
+
+Consequences:
+- directionless development,
+- market misalignment,
+- lower morale,
+- competitive disadvantage,
+- inefficiency.
+
+Addressing a vacuum:
+- hiring skilled product managers,
+- training and development,
+- clear communication channels,
+- defined product strategy,
+- empowering product managers.
+
+**Fill the vacuum with 3 Vs:**
+
+![Vision Value Validation](assets/vision-value-validation.png)
+
+![Vision Value Validation](assets/vision-value-validation-2.png)
+
+## Metrics tips
+
+1. Aim for a specific goal. A metric is a means to an end.
+2. Reduce unknowns. Not everything can be measured, but you can measure small and proxy indicators.
+3. Strive for improvement. Measure things that will improve work.
+4. Keep a broad perspective. Measure work from multiple angles.
+5. Don't trust all numbers. Maintain a healthy, skeptical attitude.
+6. Set imprecise goals. Focus mainly on direction.
+7. Own your metrics. Everyone should be accountable for their own metrics.
+8. Don't tie metrics to salaries.
+9. Promote value and transparency. Numbers, rules, and purpose should be known to everyone.
+10. Visualize and humanize. Everyone should know the context.
+11. Measure early and often. So problems don't grow too large.
+12. Try something different. Change your perspective.
+
+Each metric shows a slice of the system the team works in. To draw the right conclusions from the numbers, look at metrics across different types (process, product, quality and technology, people and team). Metrics of different types affect each other - for example, the longer bugs take to fix, the lower customer satisfaction tends to be.
+
+### Product metrics
+
+- Customer Satisfaction Score - typically on a 1-3, 1-5, or 1-10 scale.
+- Net Promoter Score - measures customer and user loyalty; on a 1-10 scale, 0-6 are detractors, 7-8 are neutral, and 9-10 are promoters.
+- Time-to-Market - time needed to deliver a product.
+- Feature Usage - number of times a specific system feature is used.
+- Conversion Rate - share of users who perform a desired action; reflects the effectiveness of a page or ad.
+- Customer Lifetime Value - projected net profit from a customer relationship.
+- Customer Acquisition Cost - marketing + sales = cost.
+- Customer Retention Rate - percentage of customers who chose to stay.
+- Churn Rate - number of customers who left after a given period.
+- User engagement: Monthly Active Users, Daily Active Users, Number of Paying Customers, Total Sign-ups, Average Page Load Time, Total Logins, Average Session Duration, Average Sessions per User, Bounce Rate.
+- Subscription products: number of active accounts, number of active subscriptions, active paid subscriptions, total number of users, Demo to paid account conversion, cancelled subscriptions, cancelled to total active subscribers ratio.
+- Days since last: customer conversation, backlog grooming, setting or reviewing priorities.
+
+### Process metrics
+
+- Release Frequency.
+- Cumulative Flow Diagram.
+- 85th Percentile - cycle time for 85% of backlog items.
+- Cross-team Dependencies - e.g. setting up a stage environment or frontend vs backend dependencies.
+- Team process improvements - number of agreed and implemented improvements to team workflow.
+- Sprint Goal achievement.
+- Days since last: missed Sprint Goal, knowledge sharing session, experiment, implemented improvement, cancelled event, instance of micromanagement, WiP limit breach, dependency on another team.
+- Velocity.
+- Capacity.
+- Team predictability or estimation accuracy.
+- Interruptions.
+- Number of Sprint scope changes.
+- Cycle Time - work started to work done.
+- Lead Time - Product Backlog Item created to released.
+- Burndown Chart.
+- Throughput - tasks completed over time.
+- Time spent on knowledge sharing.
+
+### Team metrics (people)
+
+- Squad Health Check - delivery value, easy to release, atmosphere, code quality, learning, vision and mission, pawns or players, delivery speed.
+- Satisfaction with the last Sprint (1-5).
+- Days since last: squad health check, working agreement breach, overtime.
+- Zombie Scrum health checker (the Liberators).
+- Team barometer (Jimmy Janlen).
+- Atlassian Health Monitor.
+
+### Quality metrics (technical excellence)
+
+- Cumulative Flow Diagram for Bugs.
+- Number of Bugs.
+- Escaped Defects - number of bugs found after a release.
+- Technical Debt Ratio = time to pay off debt / time to build the application.
+- Mean Time for Changes.
+- Test Coverage.
+- Cyclomatic Complexity.
+- Defect Density - number of bugs per line of code.
+- Mean Time to Repair.
+- Days since last: production incident, work on technical debt.
+
+### Agile Assessment
+
+- Define the starting point - identify strengths and weaknesses.
+- Set goals - specific and measurable targets.
+- Tailor the approach - fit Agile to the needs of the culture and context.
+- Identify barriers - early detection makes them easier to remove.
+- Build commitment - involving key stakeholders in the process increases the chance of success.
+
+Tools:
+- agile assessment by agilefit.org.
+- agile assessment by dr Balbes.
+- Scrum assessment.
+
+## Agile Fluency Model
+
+![Agile Fluency Model](assets/agile-fluency-model.png)
+
+A - Invest in full-time team members, team workspace, team coaching, management training.
+B - Invest in productivity DevOps, UX, tech training, mentoring.
+C - Invest in market focus business expertice in team, team business ownership.
+D - Invest in inventing new practices, cross organizational focus.
+E - Complexity Theory, Org Design Theory, Alternative Governace Structures.
+
+## Return on Investment (ROI)
+
+ROI is a ratio between net income and investment. A high ROI means the investment's gains compare favourably to its cost. As a performance measure, ROI is used to evaluate the efficiency of an investment or to compare the efficiencies of several different investments. In economic terms, it relates profits to capital invested.
+
+ROI is a profitability metric expressed as a percentage, calculated by dividing an investment's net profit (or loss) by its initial cost. It can be used to make apples-to-apples comparisons and rank investments across different projects or assets. It does not account for the holding period or passage of time, so it can miss the opportunity cost of investing elsewhere. Whether or not something delivers a good ROI should be compared relative to other available opportunities.
+
+`ROI = (Current Value of Investment - Cost of Investment) / Cost of Investment`
+
+Consider factors:
+- Risk tolerance,
+- Investment duration,
+- Industry norms,
+- Personal goals.
+
+## Rate of Return
+
+The Rate of Return is the net gain or loss of an investment over a specific time period, expressed as a percentage of the investment's initial cost. It measures the percentage change from the start of the period to the end.
+
+It applies to a variety of assets: stocks, bonds, real estate, art. The simple rate of return does not account for inflation; the real rate of return does. The Internal Rate of Return (IRR) also accounts for the time value of money.
+
+`ROR = (Current Value - Initial Value) * 100 / Initial Value`
+
+Nominal Rate of Return does not consider inflation.
+Real rate of Return is inflation-adjusted.
+
+<to be continued 13.07.2026>
+
+
+
+
+
+
+
+
+
 
 ## Page 30 - Product Management Spectrum
 
