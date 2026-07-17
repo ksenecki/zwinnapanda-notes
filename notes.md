@@ -1463,3 +1463,194 @@ The model is about minimizing threats and maximizing the reward people feel when
 - Maximize reward: clarify individual goals and roles, team hierarchy, and day-to-day expectations.
 
 **Get people's input before you introduce it.**
+
+## De-simplifying mindset and cultural change
+
+A mental model is the basic cognitive framework we use to navigate daily life. Since these models are built on experience, we can change them and intentionally influence shifts in how people think.
+
+Identity is dynamic rather than static. Every group or organization adopts changes in its own way. When leading this, you have to look for hidden motives and unspoken resistance.
+
+![De-simplifying mindset](assets/desimplifying-mindset.png)
+
+Leaders need to find ways to introduce these new perspectives. But that has to start with self-reflection. You have to ask yourself first: what if you are the one who is wrong?
+
+Only then can you create new narratives. The goal is not about implementing a flawless Agile framework. It is simply about being more adaptive and responsive than the competition.
+
+In practice, this shift means moving:
+*   from predictability to adaptability
+*   from centralized control to distributed leadership
+*   from rigid processes to empirical learning
+*   from sporadic handoffs to continuous delivery
+*   from fearing change to welcoming it
+*   from working in silos to collaborating across departments
+*   from tracking tasks to pursuing business objectives
+*   from hiding failure to learning from it
+*   from big-bang launches to steady, incremental delivery
+*   from long-term predictive plans to short-term adaptive plans
+
+## OCAI model
+
+The Organizational Culture Assessment Instrument maps how a company actually operates. It is built on four core human motivations: the need to bond, to learn, to acquire, and to defend.
+
+![The Organizational Culture Assessment Instrument model](assets/ocai-model.png)
+
+The model derives from the Competing Values Framework.
+
+The assessment evaluates six key cultural aspects:
+1. Dominant characteristics
+2. Leadership style
+3. How employees are managed
+4. What keeps the organization together (the structural glue)
+5. Strategic focus areas
+6. How success is defined
+
+Using this assessment has several practical advantages:
+*   **Focused.** It evaluates key cultural aspects without getting lost in endless metrics.
+*   **Realistic.** It shows you the culture as it is, rather than how managers wish it looked.
+*   **Inclusive.** It is designed to be simple, making it easy to involve everyone in the organization.
+*   **Quantitative.** The results give you a clear current profile to compare against your preferred profile.
+*   **Rich.** You can easily add qualitative details such as typical behaviors and shared beliefs.
+*   **Independent.** The process is straightforward enough to run independently without calling in outside consultants.
+
+## Competing Values Framework
+
+This framework shows how organizations operate. It maps the connection between how leaders behave, the cultures those behaviors build, and the value they ultimately produce.
+
+The framework is built around two primary dimensions:
+*   flexibility versus stability
+*   an internal versus external focus
+
+![Competing Values Frameworkl](assets/competing-values-framework.png)
+
+### Collaborate: relationships and development
+This culture feels like a family. Leaders act as mentors and team builders, and the group values loyalty, development, and tradition.
+
+### Create: innovation and agility
+Flat, fast-moving, and creative. The focus is on rapid growth and taking experimental risks, prioritizing agility over tight control.
+
+### Compete: results and performance
+Everyone is customer-focused and driven by clear goals, with performance indicators like market share and profit. Leaders are demanding and competitive.
+
+### Control: stability and structure
+Workplaces are structured and formalized. Leaders coordinate and monitor processes to minimize risk, solve problems, and keep details organized.
+
+## Plan-Do-Study-Act
+
+An iterative, four-stage model for improving processes and managing change. It begins with three core questions:
+1. What are we trying to accomplish?
+2. How will we know that a change is actually an improvement?
+3. What changes can we make that will lead to an improvement?
+
+### Plan
+1. Put together a team, define roles, and set a schedule.
+2. Draft an aim statement.
+3. Map out the current process by asking:
+    - How are we performing right now?
+    - How do we currently do this work?
+    - What are the main steps?
+    - Who is involved, and what are their tasks?
+    - What is working well?
+    - What needs to be improved?
+
+To start, brainstorm the workflow, try to map it out, and then gather extra details to fill in any gaps.
+
+4. Write a clear statement describing the problem.
+5. Identify causes and brainstorm alternatives:
+    - Is the current process efficient, and what is its actual cost?
+    - Are we moving in the right direction?
+    - Does another team do this differently?
+    - Draft predictive hypotheses like "If we do X, then Y will happen."
+
+### Do
+Implement the plan on a small scale, and document any problems or unexpected observations.
+
+### Study
+Use the aim statement from the planning phase and the data collected during implementation to analyze the results:
+- Did the work match the plan?
+- Was the change worth the investment?
+- What trends are showing up in the data?
+- Were there any unintended side effects?
+
+### Act
+Reflect on the outcomes, celebrate lessons learned, and institutionalize the improvements:
+- Share accomplishments with internal and external customers.
+- Put measures in place to preserve your gains.
+- Make long-term plans to sustain and build on these improvements.
+- Run additional iterations of the cycle as needed.
+
+## Objectives and key results
+
+OKRs are a simple tool for outlining what you want to achieve and tracking the milestones needed to get there.
+
+An objective defines what you want to accomplish.
+
+Key results monitor how you reach that objective. Effective key results are specific, time-bound, and aggressive yet realistic. They must be measurable and verifiable: there is no middle ground, as you either hit the result or you do not.
+
+Most teams write OKRs with a single objective at the top followed by three to five supporting key results:
+
+> I will achieve this objective as measured by these key results.
+
+For example:
+
+> I will improve website reliability for the vast majority of visitors, as measured by seven out of ten users completing their tasks, a page load time under one second, and an error rate under 1%.
+
+Another example:
+
+**Objective:** Build a planning model for the company.
+*   **KR 1:** Complete the planning presentation on time.
+*   **KR 2:** Draft a sample set of quarterly OKRs.
+*   **KR 3:** Gain agreement from management for a three-month trial.
+
+## Key performance indicators
+
+A Key Performance Indicator is a quantifiable measure of performance over time against a specific goal. KPIs provide clear targets for teams, milestones to gauge progress, and data to help make better decisions.
+
+### KPIs versus metrics
+*   **KPIs** are the critical targets you track to make the most impact on strategic business outcomes. They directly support strategy and keep teams focused on what matters most.
+*   **Metrics** track the success of daily activities. While they support your KPIs, they are not the most critical measurements on their own.
+
+KPIs help by:
+*   keeping teams aligned
+*   acting as a quick health check for the business
+*   highlighting where to make adjustments
+*   holding teams accountable for results
+
+### Types of KPIs
+*   **Strategic.** These focus on the big picture and overall health of the organization.
+*   **Operational.** These look at shorter timeframes and focus on process efficiency.
+*   **Functional.** These are tied to specific departments, such as finance or IT.
+*   **Leading versus lagging.** Leading indicators help predict future trends, while lagging indicators show what has already happened.
+
+### Developing KPIs
+1. Define how you will use each indicator.
+2. Tie them directly to your strategic goals.
+3. Write SMART targets (specific, measurable, achievable, relevant, and time-bound).
+4. Keep the metrics simple and clear.
+5. Plan to review and iterate on them.
+6. Avoid tracking too many indicators at once.
+
+## Domain-driven design
+
+Domain-Driven Design aligns software development with the actual business domain, using insights from domain experts to shape the codebase. This approach breaks down large systems into manageable components called bounded contexts, each with its own internal model.
+
+By using this approach, developers, domain experts, and users can share a common vocabulary called ubiquitous language. This shared vocabulary ensures the software's structure directly matches real-world business concepts.
+
+This methodology works best for complex projects where strategic design patterns help organize domain concepts and partition large applications.
+
+### Strategic design
+1. **Bounded contexts.** A clearly defined boundary containing a specific model within the larger domain.
+2. **Context mapping.** A technique to define relationships and data flow between different bounded contexts.
+3. **Strategic patterns.** Architectural patterns used to organize the system.
+4. **Shared kernel.** A shared resource or code library common to multiple bounded contexts.
+5. **Anti-corruption layer.** A translation layer that prevents external system models from leaking into a clean core domain model.
+6. **Ubiquitous language.** A shared, evolving vocabulary used by the entire team to guarantee clarity and alignment.
+
+### Tactical design patterns
+1. **Entity.** An object defined by a unique identity that persists through a distinct lifecycle.
+2. **Value object.** An immutable object defined entirely by its properties, with no unique identity.
+3. **Aggregate.** A cluster of domain objects treated as a single transactional unit with a defined boundary.
+4. **Repository.** An abstraction layer that behaves like an in-memory collection for retrieving and storing aggregates.
+5. **Factory.** A design pattern used to isolate the creation logic of complex objects.
+6. **Service.** An operation or behavior that is important to the domain but does not naturally belong inside a specific entity or value object.
+
+
