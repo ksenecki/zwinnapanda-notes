@@ -1653,4 +1653,227 @@ This methodology works best for complex projects where strategic design patterns
 5. **Factory.** A design pattern used to isolate the creation logic of complex objects.
 6. **Service.** An operation or behavior that is important to the domain but does not naturally belong inside a specific entity or value object.
 
+# Winnie-the-Pooh management school
+[Winnie-the-Pooh on Management](https://www.worldofbooks.com/en-gb/products/winnie-the-pooh-on-management-book-roger-e-allen-9780143119661?sku=GOR005774359)
+
+## The six functions of a manager
+1. Setting objectives.
+2. Organizing.
+3. Motivating.
+4. Developing people.
+5. Communicating.
+6. Measuring and analyzing results.
+
+## Communication rules
+1. Communication requires an actual exchange of information.
+2. The information you share should be as clear and complete as possible.
+3. Information must mean something to the person receiving it.
+4. Always check that the recipient actually understood the message you sent.
+5. You can share information in many ways. Using multiple channels makes the message clearer and more credible, but you must keep the message consistent. Consistency is critical. Remember: actions speak louder than words.
+
+# Winnie-the-Pooh and problem solving
+[Winnie-the-Pooh on Problem Solving](https://www.worldofbooks.com/en-gb/products/winnie-the-pooh-on-problem-solving-book-roger-e-allen-9780413707109?sku=GOR003055417)
+
+## UNDERSTAND
+- **U**ncover the actual problem or situation.
+- **N**otice, organize, and map out the problem's scope.
+- **D**iscover what is going on by asking questions about every part of it.
+- **E**xplore possible solutions, pick the best one, and flesh it out.
+- **R**eview the results to make sure the solution actually worked.
+
+### 1. Uncover the problem or situation
+- I found the problem, or the problem found me.
+- Is it simple, complex, complicated, or just a standalone issue?
+- State the problem clearly in plain terms.
+
+### 2. Notice and define
+- Your starting point.
+- The ultimate goal.
+- Real-world constraints.
+
+### 3. Discover information
+- Why does this matter? Why am I the one solving it?
+- What, exactly, are we dealing with here?
+- Where does it happen? Why there of all places?
+- Who does this affect? Why those specific people?
+- How did we get here? What started it?
+- When is this happening? Why always at that moment?
+
+### 4. Explore possible solutions
+- Draw from experience.
+- Look at the numbers.
+- Find an analogy.
+- Map or sketch it out.
+- Trust your intuition.
+- Use logical deductions.
+- Try anything else that works.
+
+#### Idea generator
+- Try exaggerating the problem.
+- Strip away a part of it.
+- Shrink the scale.
+- Swap the problem out for something else entirely.
+- Add an extra element.
+- Combine two different pieces.
+- Take something away.
+- Try free association.
+- Swap two different parts around.
+
+Select the best solution.
+
+Refine the details.
+
+### 5. Review and monitor results
+- Sketch out an action plan: the path from where you are to where you need to be.
+- Run a small pilot test first.
+- Put the solution in place and watch how it performs.
+
+## Crisis-resistant leadership: Shackleton
+[Sir Ernest Shackleton and the Endurance Expedition: Secrets of Crisis-Resistant Leadership](https://ksiegarnia.pwn.pl/Sir-Ernest-Shackleton-i-wyprawa-Endurance.-Sekrety-przywodztwa-odpornego-na-kryzys-300213215.html)
+
+- Be transparent with your team. Communicate the values and behavior that matter to you.
+- React quickly and decisively to team crises.
+- Stay optimistic and focus on the future. Do not dwell on past mistakes. Revisit them only to learn from them.
+- Inspire your team with a clear future vision. Set plain tasks and engage people.
+- Lead by example. Inspire your team with your own actions.
+- Appreciate your team, foster cooperation, and find reasons to celebrate.
+- Build a sense of unity and fairness within the team.
+- Develop a strong second-in-command to support you in managing the team.
+- Pay attention to your surroundings and do not shrink from making difficult decisions.
+- Take action when things change. Focus on what you can actually control.
+- Build commitment and intrinsic motivation using metaphors and symbols.
+- Guide the process and draw on your team's collective wisdom.
+- Keep processes running smoothly. Help individual team members develop their skills.
+
+**Values**: cooperation, humility, reliability, responsibility, growth, loyalty, support, commitment, consistency, diligence.
+
+**Example**
+In both professional and personal life, I pay close attention to responsibility. To me, this means delivering on commitments: meeting deadlines, showing up on time for meetings, and keeping others informed when issues arise. Taking responsibility also means that when dealing with a problem, I first look for solutions within my sphere of influence.
+
+**Phrases to use**  
+I will not agree to...  
+I do not accept...   
+I will hold people accountable for...  
+I will step in and hold people accountable when...  
+I will especially appreciate...  
+I will promote...  
+I will recognize people most for...  
+
+**Communication structure**  
+Intent.  
+Stating the facts.  
+Resulting consequences.  
+Sincere gratitude or request.  
+
+**Phrases to avoid**  
+- You are...  
+- You must, you should...  
+- If I were you, I would...  
+- Don't you think it would be better if...?  
+- A responsible person would know...  
+- You always do this, you never follow...   
+
+**Engaging the team**  
+- I want to hear your thoughts...  
+- Your opinion matters to me...  
+- Do you think this is worth doing...?  
+- What solution do you recommend...?  
+- How would you solve this problem?  
+
+Development: delegating responsibilities.  
+1. Gathering information.  
+2. Gathering information and suggesting solutions.  
+3. Gathering information and deciding on a solution together.  
+4. Developing a solution independently for approval by the manager.  
+5. Designing and implementing a solution with updates after each step.  
+6. Designing and implementing a solution with a final report.  
+
+Current difficulties, problems, and challenges.  
+- What is blocking you?  
+- What difficulties are you experiencing?  
+- What are the limitations?  
+- What is causing these difficulties?  
+- What is the source of your frustration?  
+
+Goals, needs, and desires.  
+- What do you want to achieve?  
+- What are your goals?  
+- What matters to you?  
+- What objective are you setting for yourself?  
+- What are your needs?  
+- What would success look like to you?  
+
+Understanding current and future states.  
+- When, where, and how exactly did this happen?  
+- How often and in what quantity does this occur?  
+- How important is this to you?  
+- Why is this happening?  
+
+Consequences of these situations.  
+- What are the consequences of these actions?  
+- Who else is affected by this action?  
+- What other issues does this cause in your work?  
+- Who else would benefit from this?  
+- What are the possible consequences?  
+
+Measurable gains and losses.  
+- How much could this cost you?  
+- How much could this mean to you or others?  
+- What could this be equivalent to?  
+- What are your estimates?  
+
+## 10 rules for delivering impossible projects
+[10 rules for delivering impossible projects](https://lubimyczytac.pl/ksiazka/5123266/10-zasad-dowozenia-projektow-nierealnych-jak-odnosic-sukcesy-w-trudnych-i-zlozonych-projektach-informatycznych)
+
+1. Get involved in contract negotiations.
+2. Define what delivering the project actually means.
+3. Be helpful and show commitment.
+4. Build relationships and influence.
+5. Focus on progress, stay pragmatic.
+6. Apply pressure and leverage your position.
+7. Manage the flow of information intentionally.
+8. Monitor the project's financial health.
+9. Create and document your own version of the project history.
+10. Focus on long-term client relationships.
+
+## ADKAR
+It is a change management framework based on the idea that organizations only change when the individuals within them do. 
+
+The acronym stands for:
+**Awareness**: Understanding why the change is necessary.
+**Desire**: The willingness to participate and support the change.
+**Knowledge**: Knowing how to make the change happen.
+**Ability**: Developing the skills and day-to-day behaviors required.
+**Reinforcement**: Keeping the new habits in place over time.
+
+Organizations use ADKAR within Prosci's change management process. It helps guide people through transitions by identifying specific personal barriers and addressing them directly.
+
+The framework provides a clear path for managing individual transitions. It also helps managers deal with friction, making sure employees have the tools and training they need to succeed.
+
+## CLARC
+This model defines five roles that people managers need to play during transitions. Each role connects to a specific element of ADKAR:
+
+**Communicator**: Sharing clear messages about the transition to build **Awareness**.
+**Liaison**: Serving as a direct link between employees and project teams, which supports **Reinforcement**.
+**Advocate**: Supporting the transition publicly to build **Desire**.
+**Resistance Manager**: Spotting and addressing friction to encourage both **Desire** and **Reinforcement**.
+**Coach**: Working with individuals to help them gain the knowledge and **Ability** they need to adapt.
+
+Managers use CLARC to lead their teams through the ADKAR stages, making sure individual needs align with company goals. This structure strengthens the link between leadership behavior and employee success. It also gives managers a clear set of responsibilities during a transition.
+
+## PETALS
+It is a self-assessment framework for tracking and improving engineering team health. Rather than relying on external metrics, teams rate themselves in five distinct areas:
+
+**Productivity**: How efficiently the team delivers value. This covers meeting deadlines, keeping tech debt low, and keeping workloads manageable. A low score of 1 points to chronic overtime and missed deliverables, while a 5 means high-quality output without burning out.
+**Enjoyment**: The interest and satisfaction people derive from their work. This ranges from dread and disappointment at score 1, up to pride and enthusiasm at score 5. It is not about constant personal happiness, but whether people find their projects meaningful and growth-oriented.
+**Teamwork**: How well everyone collaborates and trusts each other. High scores of 4 or 5 reflect psychological safety, constructive conflict resolution, and joint ownership of outcomes, while low scores of 1 or 2 suggest silos and unresolved tension.
+**Learning**: Opportunities for skill development and knowledge sharing. A 5 means a culture of continuous improvements where experimentation is encouraged and failures are lessons. Stagnant workflows or a lack of training lead to lower scores.
+**Serenity**: Stress levels and mental well-being. Teams at 1 or 2 struggle with constant pressure, tight deadlines, or poor work-life balance, while 4 or 5 means reasonable workloads and supportive leadership.
+
+PETALS runs on anonymous, self-reported data collected through customizable forms. Everyone rates the five dimensions individually, and the results are averaged.
+
+The real value of the tool comes from discussing these numbers during retrospectives. Teams compare individual votes with the team average to spot gaps, find root causes, and build solutions together.
+
+Because team dynamics shift, teams should run this assessment quarterly or after completing major projects. Each run ends with a few concrete, time-bound tasks. This might be starting a pair-programming rotation to improve teammate collaboration, or blocking out "no-meeting Wednesdays" to restore serenity.
+
 
