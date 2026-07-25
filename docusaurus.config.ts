@@ -120,7 +120,7 @@ const config: Config = {
             },
             {
               label: 'Original Notes Archive',
-              href: 'https://github.com/ksenecki/zwinnapanda-notes/blob/main/notes.md',
+              href: 'https://github.com/ksenecki/zwinnapanda-notes/blob/main/original-notes/notes.md',
             },
           ],
         },

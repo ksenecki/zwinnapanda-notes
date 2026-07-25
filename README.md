@@ -43,6 +43,26 @@ Generates a static production build in `build/`.
   page containing the entire handbook, then use your browser's print dialog
   (Ctrl/Cmd+P → Save as PDF) to export it as one document.
 
+## Deploying to GitHub Pages
+
+This repo already includes a GitHub Actions workflow
+(`.github/workflows/deploy.yml`) that builds and deploys the site
+automatically on every push to `main`.
+
+**One-time setup** (in your GitHub repository):
+
+1. Go to **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Push to `main` — the workflow builds the site and publishes it to
+   `https://<your-username>.github.io/zwinnapanda-notes/`.
+
+If you fork or rename the repo, update `organizationName`, `projectName`,
+`url` and `baseUrl` in `docusaurus.config.ts` to match your GitHub
+username/repo name.
+
+You can also trigger a deploy manually from the **Actions** tab using
+"Run workflow" (the workflow has `workflow_dispatch` enabled).
+
 ## Project structure
 
 - `docs/` — the restructured handbook content (one folder per topic).
