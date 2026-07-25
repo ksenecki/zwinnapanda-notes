@@ -6,17 +6,12 @@
 - Identify barriers - early detection makes them easier to remove.
 - Build commitment - involving key stakeholders in the process increases the chance of success.
 
-Tools:
-- Agile assessment by agilefit.org.
-- Agile assessment by Dr Balbes.
-- Scrum assessment.
-
-0 - No capability
-1 - Beginning
-2 - Learning
-3 - Practicing
-4 - Measuring
-5 - Innovating
+0 - No capability  
+1 - Beginning  
+2 - Learning  
+3 - Practicing  
+4 - Measuring  
+5 - Innovating  
 
 ## Technical Craftsmanship
 1. Automated Unit Tests
