@@ -2,8 +2,6 @@
 
 This handbook is a curated, reorganized version of ZwinnaPanda's personal notes on Agile, product management, leadership, team dynamics, metrics, and project management.
 
-The original, unorganized source material lives in [`notes.md`](https://github.com/ksenecki/zwinnapanda-notes/blob/main/notes.md) at the root of this repository and is kept untouched as a reference archive.
-
 This site reorganizes that material into a readable, navigable handbook, grouped by topic:
 
 - **Agile** — frameworks, practices, and mindsets.
@@ -16,3 +14,7 @@ This site reorganizes that material into a readable, navigable handbook, grouped
 - **Assessments** — self-assessment checklists for Agile and Scrum practices.
 
 Use the sidebar to browse chapters, or the search bar to jump directly to a topic.
+
+## Author
+
+[Kamil Senecki](https://www.linkedin.com/in/kamilsenecki/)

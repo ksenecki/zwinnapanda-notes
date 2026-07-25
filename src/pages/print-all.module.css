@@ -1,6 +1,7 @@
 .noticeBar {
-  background-color: #111111;
-  border-bottom: 1px solid #333333;
+  background-color: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  border-bottom: 1px solid var(--ifm-toc-border-color);
   padding: 1rem 2rem;
   text-align: center;
 }
