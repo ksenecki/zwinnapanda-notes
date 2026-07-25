@@ -1,6 +1,6 @@
 # About These Notes
 
-This handbook is a curated, reorganized version of ZwinnaPanda's personal notes on Agile, product management, leadership, team dynamics, metrics, and project management.
+This handbook is a curated, reorganized version of Panda's personal notes on Agile, product management, leadership, team dynamics, metrics, and project management.
 
 This site reorganizes that material into a readable, navigable handbook, grouped by topic:
 
