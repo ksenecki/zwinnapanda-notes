@@ -1520,7 +1520,7 @@ The framework is built around two primary dimensions:
 *   flexibility versus stability
 *   an internal versus external focus
 
-![Competing Values Frameworkl](assets/competing-values-framework.png)
+![Competing Values Framework](assets/competing-values-framework.png)
 
 ### Collaborate: relationships and development
 This culture feels like a family. Leaders act as mentors and team builders, and the group values loyalty, development, and tradition.
@@ -1875,5 +1875,664 @@ PETALS runs on anonymous, self-reported data collected through customizable form
 The real value of the tool comes from discussing these numbers during retrospectives. Teams compare individual votes with the team average to spot gaps, find root causes, and build solutions together.
 
 Because team dynamics shift, teams should run this assessment quarterly or after completing major projects. Each run ends with a few concrete, time-bound tasks. This might be starting a pair-programming rotation to improve teammate collaboration, or blocking out "no-meeting Wednesdays" to restore serenity.
+
+## PRINCE2
+
+PRINCE2 (Projects in Controlled Environments) is a standard project management methodology. It grew out of PROMPT II, an IT project management method used by the UK government in the 1970s and 1980s. That was streamlined into PRINCE in 1989, which then became PRINCE2 in 1996.
+
+### Principles
+
+1. Continued business justification: Every project needs a clear financial or strategic reason to exist, checked at regular intervals using business case reviews.
+2. Learn from experience: Teams have to track what works and what does not. Maintaining a lessons log helps avoid repeating past mistakes.
+3. Defined roles and responsibilities: Everyone on the team needs a clear understanding of their role and who makes which decisions.
+4. Manage by stages: Breaking a project into shorter, distinct stages makes it much easier to plan, monitor, and adjust.
+5. Manage by exception: Project managers set specific boundaries for targets like cost and time. Senior management only steps in when those limits are about to be breached.
+6. Focus on products: The emphasis is on the final outputs. Clear product descriptions and quality checks make sure the final deliverables meet expectations.
+7. Tailor to suit the project: The methodology is not rigid. It should be scaled up or down based on the project's size, environment, and complexity.
+
+### PRINCE2 practices
+
+1. Business case: Establishes why the project is worth doing and tracks its ongoing value.
+2. Organization: Defines how the project team is structured.
+3. Quality: Checks that deliverables meet the required standards.
+4. Plans: Maps out who will do what, how they will do it, and when.
+5. Risk: Identifies and handles uncertainties before they cause problems.
+6. Change: Controls how updates or modifications to the project are handled.
+7. Progress: Monitors and reports on how the project is actually going compared to the plan.
+
+### Performance targets
+
+- Time
+- Cost
+- Quality
+- Scope
+- Risk
+- Benefits
+
+### Processes
+
+1. Starting up a project
+2. Directing a project
+3. Initiating a project
+4. Controlling a stage
+5. Managing product delivery
+6. Managing stage boundaries
+7. Closing a project
+
+### Roles
+
+- Project board:
+    - Executive
+    - Senior user
+    - Senior supplier
+- Project manager
+- Team manager
+- Project supplier
+- Project assurance
+- Change authority
+
+## Leading vs lagging metrics
+
+Focus on leading metrics to influence lagging ones.
+
+`Diet (calories/day) + Exercise (workout/week) => Weight Loss (weight)`
+
+## What drives us
+
+`Autonomy + Mastery + Purpose`
+
+Autonomy: having control over what we do and how we do it.
+Mastery: getting better at our skills and our craft.
+Purpose: knowing our work actually matters.
+
+`Motivation 1.0 (survival and basic needs) -> Motivation 2.0 (reward/punishment) -> Motivation 3.0 (intrinsic motivation)`
+
+## Estimates
+
+Even bad data can be framed in a convincing way.
+
+> Why should I invest with you?
+> My friend has a median gain of 8% per year.
+
+![Estimates](assets/estimates.png)
+
+## Real-world agility
+
+Flow: how work moves through a team's process, workflow, or board.
+Value: the actual impact of what we deliver and how well it maps to company goals.
+Culture: the shared mindset and behaviors around learning and improving together.
+Delivery: the practices we use to manage expectations around complex, unpredictable work.
+
+## DORA (DevOps Research and Assessment)
+
+This framework categorizes organizations into four performance levels based on their metrics: elite, high, medium, and low performers. Elite performers are twice as likely to meet or exceed their organizational performance goals compared to lower-performing teams.
+
+### Velocity and throughput metrics
+
+1. **Deployment frequency**: A higher deployment frequency indicates a more efficient and responsive delivery process, which allows teams to collect feedback sooner and iterate faster.
+2. **Lead time for changes**: The time it takes from code commit to successful deployment in production. This indicates how quickly your team can respond to business needs.
+
+### Stability metrics
+
+3. **Change failure rate**: The percentage of deployments that cause a failure in production requiring immediate action.
+4. **Mean time to recovery**: How quickly an organization can recover from a failure in production.
+5. **Reliability**: Added recently by the DORA team, this measures an organization's ability to meet its reliability objectives such as Service Level Agreements (SLA), performance targets, and error budgets.
+
+**Benefits:**
+- Enhanced operational visibility
+- Data-driven decision making
+- Continuous improvement
+- Benchmarking against industry standards
+- Team alignment and collaboration
+- Data collection challenges
+
+## Delusions
+
+Agile Delusion: Agile does not mean Fast
+Process Delusion: SDLC is NOT linear
+Mindset Delusion: set incentives not mind
+Manager Delusion: lead with alignment
+Leadership Delusion: own the change
+
+## Collaboration Debt
+
+- Coning's ownership model
+- Tuckman's stages of group development
+- Heron's facilitation modes
+- Lencioni's five dysfunctions of a team
+- Pink's drivers
+- Green's trust equation
+- Covey's circles of influence
+- Schwarz's team effectiveness model
+
+`Collaboration Debt = (Process Debt + People Debt + Information Debt)/(Response Capacity)`
+
+### Collaboration Debt Canvas
+
+1. **Problem**: Describe the specific problem with collaboration.
+2. **Zen state**: What would reality look like without this problem?
+3. **Impact**: What does this problem mean for each area:
+    - **Processes**: when it increases vs. when it decreases,
+    - **People**: when it increases vs. when it decreases,
+    - **Information**: when it increases vs. when it decreases.
+4. **Conversation**: How to bring up this topic constructively? What question is worth asking to start the discussion? Who should be included in the conversation? Which phrasing will be most effective? How should the problem be presented to avoid giving offense?
+5. **Measure of change**: How will I know that things have improved?
+6. **Next steps**: What else can I do over the next 7 days?
+
+## Coning's model
+
+It focuses not only on group dynamics but also on the role of the leader in each phase.
+
+1. Orientation phase: Team members are cautious and uncertain. The team is just getting to know each other. Trust is lacking. The leader should be directive, clearly defining goals, tasks, and rules of collaboration.
+2. Dissatisfaction (rebellion) phase: Conflicts arise within the team, along with resistance to authority and power struggles. The leader should still be directive, but also consistent and firm, maintaining clear boundaries.
+3. Integration (norming) phase: The team has established rules of collaboration. Trust increases, communication improves, and the team unifies. The leader can be more supportive and participatory, delegating some decisions.
+4. Production (performance) phase: The team operates independently and effectively. They are focused on results and display a high level of collaboration. The leader can delegate, trusting the team and intervening only when necessary.
+5. Renewal or regression phase (optional): Stagnation, burnout, or a need for change may emerge. The leader should recognize these symptoms and implement development activities, redefining goals if necessary.
+
+Core assumptions of the model:
+- A team does not develop automatically; it requires action from the leader.
+- The leadership style must change over time.
+- If the leader fails to adapt, the team will begin to regress.
+
+## Tuckman's stages of group development (1965)
+
+1. Forming:
+    - Team members get to know each other. They are polite, tentative, and avoid conflict. There is a high reliance on the leader.
+    - High courtesy, lack of clear roles, and a need for security are typical.
+    - The leader acts as a guide who provides direction, explains goals, and builds trust.
+2. Storming:
+    - Initial tensions, conflicts, and struggles over roles and influence emerge. Team members may question the goals or the leader's authority.
+    - Criticism, resistance, and frustration are a natural part of this process.
+    - The leader acts as a mediator, supporting the conflict resolution process and building trust.
+3. Norming:
+    - Members accept one another, developing shared norms, roles, and ways of working together.
+    - Trust, loyalty, and communication improve.
+    - The leader facilitates, strengthens team autonomy, and offers support.
+4. Performing:
+    - The team operates effectively, autonomously, and with high motivation. Roles are clear, and conflicts are resolved constructively.
+    - Focus is on goals and high performance.
+    - The leader delegates and supports only when necessary.
+5. Adjourning (added in 1977):
+    - Dissolution of the team after project completion. Emotions related to parting may arise.
+    - Reflection, celebrating success, and a sense of loss are common.
+    - The leader summarizes the work, offers thanks, and supports the team's transition to new tasks.
+
+## Heron's facilitation modes
+
+For planning.
+
+### Hierarchical mode
+
+- Autocratic direction: You decide on the agenda yourself, without consulting group members.
+- Consultative direction: You decide on the agenda after gathering proposals from group members based on their needs and interests. The final decision remains with you, whether or not you take their suggestions into account.
+
+### Collaborative mode
+
+- Negotiation: You present your ideas at the negotiating table and decide on the agenda together with the group, seeking agreement and, when necessary, mutual compromise between your proposals and those of the group members.
+- Coordination: You act as the chair of the group's planning meeting, guiding and supporting the group to create the plan. You do not negotiate the plan with the group; instead, you facilitate its emergence from the group. This approach is more group-centric than negotiation and sits on the boundary of the autonomous mode.
+
+### Autonomous mode
+
+- Functional delegation: Through assignment or negotiation, you delegate planning functions to individual group members, and the procedure of integrating these elements into a collective plan to the entire group.
+- Delegation contract: Within a contract with the group members, defined either from above or through negotiation, you delegate the entire, detailed planning to the group members to complete in their own way.
+
+## Lencioni's team dysfunctions
+
+1. Absence of trust
+2. Fear of conflict
+3. Lack of commitment
+4. Avoidance of accountability
+5. Inattention to results
+
+To "reverse" this pyramid and build a healthy team:
+1. Develop trust, e.g., through honesty, team-building exercises, and feedback.
+2. Encourage constructive conflict, creating space for differences of opinion.
+3. Build commitment through clear decisions and a shared vision.
+4. Support mutual accountability so that the entire team, not just the leader, responds.
+5. Focus on collective results, setting goals and monitoring progress.
+
+## Pink's motivation drivers
+
+### Autonomy
+- The need to self-direct how, when, and what to work on.
+- Freedom regarding tasks, time, team, and work techniques.
+- This is not about total independence, but about having input and control.
+
+### Mastery
+- The urge to get better at something that matters.
+- People are motivated when they feel progress and develop skills.
+- This requires challenges, feedback, and learning opportunities.
+
+### Purpose
+- The need to do something meaningful that serves a purpose larger than money or profit.
+- People want to know that their work matters to others and that they are contributing to something valuable.
+
+| Motivation 2.0 | Motivation 3.0 |
+|---|---|
+| punishments and rewards | autonomy, mastery, and purpose |
+| motivating through money | motivating through meaning and development |
+| control and supervision | trust and independence |
+
+## Green's trust equation
+
+`Trust = (Credibility + Reliability + Intimacy) / Self-orientation`
+
+**Credibility**: what you say, including knowledge, competence, and experience. People believe you know what you are talking about.
+**Reliability**: what you do, including keeping your word and predictability. People can count on you.
+**Intimacy**: how safe people feel with you. This involves emotional trust, listening skills, discretion, and empathy.
+**Self-orientation**: how much you focus on yourself instead of others. A large ego, a need for control, or self-promotion will quickly reduce trust.
+
+According to Green's trust equation:
+- Want to be more credible? Build competence, speak with specifics.
+- Want to be more reliable? Do what you promised. Always.
+- Want to build intimacy? Listen, ask questions, be discreet.
+- Want to be less self-oriented? Focus on the other person, not yourself.
+
+## Covey's circle of influence
+
+Your circle of influence consists of things you can actually affect. Your circle of concern covers areas you worry about but where your influence is tiny or non-existent.
+
+1. Circle of concern (mostly out of our control):
+- Politics and the economy
+- The health of our loved ones
+- Climate change
+- Decisions made by our company
+
+2. Circle of influence (what we affect):
+- Our behavior, decisions, habits
+- How we talk to people
+- How we manage our time and emotions
+- How we react when things get tough
+
+### Reactive action
+When people focus on their worries and concerns, they spend more time on them than on things they can control. This makes their circle of concern grow and shrinks their circle of influence.
+
+![Reactive action](assets/reactive-action.png)
+
+### Proactivity
+Focusing on what we can control expands our knowledge and experience, which builds our credibility. This naturally widens our circle of influence.
+
+![Proactive action](assets/proactive-action.png)
+
+**Not everything is up to you, but something always is.**
+
+## Schwarz's team effectiveness model
+
+This model helps assess and develop team performance, especially in environments requiring collaboration and adaptability.
+
+### Team effectiveness criteria
+1. Performance criteria. To what extent team outcomes meet stakeholder expectations. This means the quality, timeliness, and value of the work relative to established goals.
+2. Process criteria. How well team collaboration and communication enable decision-making, knowledge sharing, and problem-solving. This category looks at role clarity, structure, access to information, and feedback mechanisms.
+3. Personal criteria. How working in the team affects personal growth, satisfaction, and the well-being of its members. An effective team provides opportunities to grow, take on challenges, and build interpersonal relationships.
+
+All three criteria must be met to consider a team effective.
+
+Factors that shape this effectiveness fall into three main areas:
+- **Structure**: Rules, roles, and overall team composition.
+- **Processes**: How decisions are made and how people communicate.
+- **Context**: External and organizational factors, resources, and leadership.
+
+## Quotes
+
+> Anything that begins well, ends badly. Anything that begins badly, ends worse. - Pudder's Law
+
+> If the facts do not fit the theory, they must be disposed of. - Maier's Law
+
+> You can't win. You can't break even. You can't even quit the game. - Ginsberg's Theorem
+
+> If it looks easy, it's tough. If it looks tough, it's damn near impossible. - Stockmayer's Theorem
+
+> A well-sold project has a chance of being profitable. A poorly-sold project is bound to be unprofitable. - industry saying
+
+> Attitude is a little thing that makes a big difference. - Winston Churchill
+
+> Get closer than ever to your customers. So close that you tell them what they need well before they realize it themselves. - Steve Jobs
+
+> Most people spend more time and energy going around problems than in trying to solve them. - Henry Ford
+
+> Any fool can criticize, condemn and complain, and most fools do. - Dale Carnegie
+
+> Always make the other person feel important. - Dale Carnegie
+
+> I think that sincerity, simplicity and directness, which I (probably) seek to achieve, are often taken for pure stupidity, and, since we do not live in a sincere world, it is very possible that being sincere is stupidity. - Marilyn Monroe
+
+> The line between sincerity and stupidity is very thin. - Panda
+
+> Si vis pacem, para bellum. If you want peace, prepare for war. - Roman proverb
+
+> Everything degenerates under pressure. - Murphy's Law of Thermodynamics
+
+> In theory there is no difference between theory and practice. In practice there is. - Yogi Berra
+
+> Insanity is doing the same thing over and over again and expecting different results. - Albert Einstein
+
+> Anything that is put together falls apart sooner or later. - Murphy's Law
+
+> Much of what we call management consists of making it difficult for people to work. - Peter Drucker
+
+> Compared to the skill of organizing daily work, everything else in life seems like child's play... - Johann Wolfgang Goethe
+
+> The greatest enemy of knowledge is not ignorance, it is the illusion of knowledge. - Stephen Hawking
+
+> The best is the enemy of the good. - Voltaire
+
+> An investment in knowledge pays the best interest. - Benjamin Franklin
+
+> The greedy person loses twice. - Panda
+
+> Every company's business starts and ends with a deep analysis of numbers. - Bill Gates
+
+> Success is not final, failure is not fatal. - Winston Churchill
+
+> Theory is when you know everything but nothing works. Practice is when everything works but no one knows why. - Jan Miodek
+
+> If everything seems to be going well, you have no idea what is really going on. - Murphy's Law
+
+> Foolishness is most dangerous when it has sound arguments in its defense. - Tadeusz Kotarbiński
+
+> When something is important enough, you do it even if the odds are not in your favor. - Elon Musk
+
+> Woe to the companies that glorify the past, no matter how good it was. - Jeff Bezos
+
+> What we learn from history is that people don't learn from history. - Warren Buffett
+
+> The best way to predict the future is to create it. - Peter Drucker
+
+> It is not necessary to change. Survival is not mandatory. - W. Edwards Deming
+
+> If you work just for money, you'll never make it, but if you love what you're doing and you always put the customer first, success will be yours. - Ray Kroc
+
+> You can have everything in life you want, if you will just help enough other people get what they want. - Zig Ziglar
+
+> Be stubborn on vision, but flexible on details. - Jeff Bezos
+
+> Ignoring bad news is a recipe for failure. - Bill Gates
+
+> The most important thing to do if you find yourself in a hole is to stop digging. - Warren Buffett
+
+> He who works all day has no time to make money. - John D. Rockefeller
+
+> All you have in life is your good name. - Richard Branson
+
+> Any business needs to have a long-term perspective. - Jeff Bezos
+
+> It's kind of fun to do the impossible. - Walt Disney
+
+## Self-coaching questions
+
+1. How are you feeling at work today? Is there anything that could make you feel better?
+2. What do you like most about your job? What do you find most difficult?
+3. Do you feel valued for your work? If not, what could you change?
+4. Do you have everything you need to do your job?
+5. Do you feel you are growing in your current role? What could help you grow further?
+6. What skills or areas would you like to develop in the coming months?
+7. Do you have ideas on how to improve your work or the team's work?
+8. Who in the team do you work with best and why?
+9. Are there people with whom you would like to improve relationships? Who can help you with this?
+10. How do you assess the atmosphere in the team? Can anything be improved? How?
+11. What was the greatest difficulty you faced last week? How did you handle it?
+12. Have you felt tired or overwhelmed by responsibilities recently? Can you say why?
+13. Do you have time to rest and recharge after work?
+14. Has anything demotivated you recently? What can we do about it?
+15. Is anything concerning happening in your team?
+16. Do you think the team has a clear direction? What might help?
+17. How do you assess the way priorities are set and communicated? Is there anything that makes it hard to plan your work?
+18. Are your daily tasks aligned with what you consider most important for product development?
+19. Do you feel heard when you raise issues or ideas? What happens to them afterward?
+20. What could improve collaboration between X and Y?
+21. Do you currently have enough opportunities to test new ideas, solutions, and technologies?
+22. Are there areas where the team should be more independent? How can we achieve this?
+23. What has recently had a positive impact on your motivation?
+24. What has recently weakened your motivation? Can we do anything to prevent it? How?
+25. What can be done to improve the atmosphere and team's bonding?
+
+## Underperformance questions
+1. How is your energy level doing these days?
+2. Hwo is your workload and bandwidh lately?
+3. I have noticed some things falling through the cracks lately, like `an example`. How might we work together to address this moving forward?
+4. Iwould love to be helpful as I can here. Can I clarify priorities, take something off your plate, or provide more context on anything?
+5. What feeld harder latelu than it should?
+6. What feels clear of unclear to you?
+7. What part of the project feels draining for you right now?
+8. What part of the project feels energizing for you?
+9. Do you have any pointers for how J have been communicating?
+
+# NOTES TO PUT SOMEWHERE
+
+The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness.
+
+Agile is a mindset described by 4 Values, defined by 12 Principles, manifested through an unlimited number of practices.
+
+## Agile Assessment
+
+0 - No capability
+1 - Beginning
+2 - Learning
+3 - Practicing
+4 - Measuring
+5 - Innovating
+
+### Technical Craftsmanship
+1. Automated Unit Tests
+2. Non-Functional Testing (scalability, performance, etc.)
+    - Ad hoc manual tests
+    - Some scripts
+    - Automated non-functional testing
+    - Robust testing framework, CI, monitoring
+    - Tests are being used to improve app's performance
+3. Test-Driven Development
+4. Continuous Integration
+5. Pair Programming
+6. Spiking
+7. Source Control/Branching
+8. Release Management
+9. Coding Standards
+10. Development Process
+11. Shared Code Ownership
+12. Software Changeability
+
+### Quality Advocacy
+1. Focus on Code Quality
+2. Process Definition (is the process visible, obvious, etc.)
+3. Internal Quality
+4. External Quality
+5. Team Ownership of Quality
+6. Defect Management/Measurement
+7. User Acceptance Testing
+8. Exploratory Testing
+
+### User Experience
+1. Graphic Elements
+2. User Experience
+3. Usability Testing
+
+### Team Dynamics
+1. Team Structure
+2. Retrospectives
+3. Standups
+4. Team Discussions
+5. Information Radiators
+6. Continuous Improvement
+7. Charter
+8. Team Self-empowerment
+9. Team Area
+10. Conflict Resolution
+11. Team's Ability to Embrace Change
+
+### Product Ownership
+1. Identified Stakeholders (RACI - Responsible, Accountable, Consulted, Informed)
+2. Stories (INVEST)
+3. Acceptance Criteria
+4. Story Sizing
+5. Delivering Value
+6. Demos
+7. User Feedback
+8. Prioritization
+9. Release Cadence
+10. Backlog
+11. Product Owner's Ability to Embrace Change
+
+### Project Management
+1. Kanban
+2. Reporting
+3. Meeting Records
+4. Milestone Review
+5. Staffing
+
+### Risk Management
+1. Risk Identification
+2. Risk Monitoring
+3. Risk Mitigation
+
+### Organizational Support
+1. Learning Culture
+2. Agile Champions (e.g., CEO gives an example, leads the change)
+3. Organizational Governance
+4. Internal Change Management
+5. External Change Management
+
+## Scrum Assessment
+
+### Artifacts
+
+#### Product Backlog
+- Product Backlog exists
+- Product Backlog is available for everyone
+- It has items for one product
+- Its items are prioritized
+- PB can be changed at any time
+- PB items are refined (detailed)
+- PB items are decomposed (Epics, User Stories, Issues)
+- All Product Backlog items are valuable
+- Estimates are relative
+- Product Backlog Items meet Definition of Ready for Sprint Planning
+
+#### Sprint Backlog
+- Sprint Backlog exists
+- Sprint Backlog reflects work needed for a Sprint Goal
+- It has a Sprint Goal and a development plan
+- It is updated at least once every 24 hours
+- Sprint Backlog belongs to the Dev Team
+
+#### Increment
+- Product Owner and Dev Team have a common sense of Definition of Ready
+- There is a Definition of Done
+- Every new Increment is integrated with previous ones
+- Test environment exists and is being used for testing
+- Everyone respects the Definition of Done
+- Quality does not decrease
+- Dev Team creates prototypes and mockups
+- Dev Team decides the architecture
+- Architecture has documentation
+- There is a Code Review
+
+### Events
+
+#### Sprint
+- Sprint is no longer than 4 weeks
+- No delay between the Sprints
+- Sprints have a fixed length
+- Scrum Team creates the Sprint Goal
+- Sprint ends when timebox expires
+- There is one Sprint Goal
+- Sprint Goal does not change
+
+#### Sprint Planning
+- There is a Sprint Planning
+- Scrum Team is involved in planning
+- Dev Team and PO decide Sprint Scope
+- Everything planned can be delivered
+- Planning ends within the timebox
+- Planning ends with a Sprint Goal, Sprint Backlog and a plan for development
+- PO is always prepared and prepares a Sprint Goal and a few User Stories
+- Scrum Team uses metrics for planning
+- User Acceptance Tests, events and fixes are taken into account
+
+#### Daily Scrum
+- There is a Daily Scrum
+- All Developers are present during Daily Scrum
+- People outside Dev Team do not interrupt
+- PO is present if the team needs him
+- Daily Scrum is no longer than 15 minutes
+- Daily Scrum is always in the same place and at the same time
+- Scrum Master does not need to be at the Daily Scrum
+- Daily Scrum is Sprint Goal-oriented
+- Dev Team has a plan for the day
+
+#### Sprint Review
+- Each Sprint has a Sprint Review
+- The entire Scrum Team is present
+- Crucial Stakeholders are present
+- Sprint Review has a timebox
+- Increment meeting Definition of Done is presented
+- Dev Team gets feedback
+- Impediments are being talked through
+- Changes in Product Backlog are being discussed
+- Team knows the plan for the next releases
+
+#### Sprint Retrospective
+- There is a retrospective
+- Process is being improved
+- Everyone can talk about the issues
+- Retro does not exceed the timebox
+- There is one Retro each Sprint
+- The entire Scrum Team is present
+- Improvement plan is being proposed
+- Retro is being facilitated by someone who is not a Scrum Master
+- Improvements have priorities
+
+### Accountabilities
+
+#### Product Owner
+- There is a Product Owner
+- Product Owner is not a Scrum Master
+- Product Owner is accessible to the Dev Team
+- Team works with one Product Owner
+- PO is accountable and decisive
+- PO is responsible for the value
+- PO has the budget
+- PO is responsible for the Backlog
+- He sets priorities for Product Backlog items
+- He knows the domain
+- Product Owner is a part of the Scrum Team
+- There is one Product Owner for a product
+
+#### Scrum Master
+- There is a Scrum Master
+- Scrum Master does not assign issues
+- Scrum Master facilitates meetings
+- Scrum Master causes impediments to be removed
+- Scrum Master is not a Team Lead
+- There is an impediments backlog
+- Scrum Master is available for the team
+- Scrum Master has 2 teams at most
+- Scrum Master protects the team
+- Scrum Master supports the Product Owner
+- Scrum Master informs the Product Owner about risks
+
+#### Development Team
+- Typically 3–9 people
+- Team does not change during the Sprint
+- Dev Team is cross-functional
+- Dev Team uses a Scrum Board
+- Burndown chart is available for everyone
+- Team synchronizes during the Daily Scrum and outside of it
+- Dev Team self-manages
+- No one interrupts the Team
+- No one manages the team
+- Dev Team estimates Product Backlog Items
+- Dev Team works on one product
+- Dev Team skills are known to everyone
+- Team keeps the velocity `+/- 20%`
+- Team measures its work and uses metrics
+- There are no sub-teams
+- Dev Team treats PO as a team member and helps him
+
+
+
+
+
+
+
 
 
