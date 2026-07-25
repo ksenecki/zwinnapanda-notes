@@ -1,0 +1,25 @@
+.noticeBar {
+  background-color: #111111;
+  border-bottom: 1px solid #333333;
+  padding: 1rem 2rem;
+  text-align: center;
+}
+
+.printArticle {
+  max-width: 900px;
+}
+
+.printArticle :global(img) {
+  max-width: 100%;
+}
+
+.printArticle :global(table) {
+  display: block;
+  overflow-x: auto;
+}
+
+@media print {
+  .noticeBar {
+    display: none;
+  }
+}

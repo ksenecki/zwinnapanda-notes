@@ -1,0 +1,170 @@
+/**
+ * ZwinnaPanda Notes - custom theme
+ * Dark mode styled to match the black & white look of zwinnapanda.pl.
+ * Light mode uses a clean, readable Infima-based palette.
+ */
+
+:root {
+  --ifm-color-primary: #1a1a1a;
+  --ifm-color-primary-dark: #000000;
+  --ifm-color-primary-darker: #000000;
+  --ifm-color-primary-darkest: #000000;
+  --ifm-color-primary-light: #333333;
+  --ifm-color-primary-lighter: #4d4d4d;
+  --ifm-color-primary-lightest: #666666;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark mode - black & white, matching zwinnapanda.pl */
+[data-theme='dark'] {
+  --ifm-color-primary: #ffffff;
+  --ifm-color-primary-dark: #e6e6e6;
+  --ifm-color-primary-darker: #d9d9d9;
+  --ifm-color-primary-darkest: #b3b3b3;
+  --ifm-color-primary-light: #ffffff;
+  --ifm-color-primary-lighter: #ffffff;
+  --ifm-color-primary-lightest: #ffffff;
+  --ifm-background-color: #000000;
+  --ifm-background-surface-color: #0d0d0d;
+  --ifm-navbar-background-color: #000000;
+  --ifm-footer-background-color: #000000;
+  --ifm-font-color-base: #ffffff;
+  --ifm-heading-color: #ffffff;
+  --ifm-toc-border-color: #333333;
+  --ifm-color-emphasis-300: #333333;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.15);
+}
+
+/* Dark mode specific overrides */
+[data-theme='dark'] html,
+[data-theme='dark'] body {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+[data-theme='dark'] a,
+[data-theme='dark'] a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+[data-theme='dark'] .navbar {
+  border-bottom: 1px solid #222222;
+}
+
+[data-theme='dark'] .navbar__title,
+[data-theme='dark'] .navbar__link {
+  color: #ffffff;
+}
+
+[data-theme='dark'] .navbar__link:hover,
+[data-theme='dark'] .navbar__link--active {
+  color: #cccccc;
+}
+
+[data-theme='dark'] .menu__link--active,
+[data-theme='dark'] .menu__link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme='dark'] .footer {
+  background-color: #000000;
+  border-top: 1px solid #222222;
+}
+
+[data-theme='dark'] table {
+  border-color: #333333;
+}
+
+[data-theme='dark'] table thead tr {
+  background-color: #111111;
+}
+
+[data-theme='dark'] table tr:nth-child(2n) {
+  background-color: #0a0a0a;
+}
+
+[data-theme='dark'] blockquote {
+  border-left-color: #ffffff;
+  background-color: #0d0d0d;
+}
+
+[data-theme='dark'] code {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+/* Scrollbar - dark mode matches zwinnapanda.pl, light mode uses browser defaults */
+[data-theme='dark'] * {
+  scrollbar-width: thin;
+  scrollbar-color: #ffffff #000000;
+}
+
+[data-theme='dark'] *::-webkit-scrollbar {
+  width: 6px;
+}
+
+[data-theme='dark'] *::-webkit-scrollbar-track {
+  background-color: #ffffff33;
+}
+
+[data-theme='dark'] *::-webkit-scrollbar-thumb {
+  background-color: #ffffff;
+  border-radius: 6px;
+  border: 3px solid #ffffff;
+}
+
+/* Homepage hero/features: black in dark mode, Infima default in light mode */
+[data-theme='dark'] .heroBanner,
+[data-theme='dark'] [class*='heroBanner'] {
+  background-color: #000000 !important;
+  background-image: none !important;
+}
+
+[data-theme='dark'] [class*='features'] {
+  background-color: #000000 !important;
+}
+
+/* Print-friendly styles (always light, regardless of active theme) */
+@media print {
+  .navbar,
+  .theme-doc-sidebar-container,
+  .theme-doc-toc-desktop,
+  .theme-doc-toc-mobile,
+  .pagination-nav,
+  .theme-doc-footer-edit-meta-row,
+  .theme-doc-version-badge,
+  footer,
+  .table-of-contents {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .main-wrapper,
+  main,
+  article {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  img,
+  table,
+  pre,
+  blockquote {
+    break-inside: avoid;
+  }
+
+  a[href]::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.85em;
+  }
+}
