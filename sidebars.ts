@@ -98,6 +98,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'leadership-coaching-communication/feedback',
         'leadership-coaching-communication/coaching-conversation',
+        'leadership-coaching-communication/match-conversation-framework',
         'leadership-coaching-communication/intent-based-leadership',
         'leadership-coaching-communication/shackleton-crisis-resistant-leadership',
         'leadership-coaching-communication/scarf',

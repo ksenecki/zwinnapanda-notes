@@ -63,9 +63,32 @@ username/repo name.
 You can also trigger a deploy manually from the **Actions** tab using
 "Run workflow" (the workflow has `workflow_dispatch` enabled).
 
+## 🐼 PandaCoach — your AI mentor
+
+PandaCoach is a chat agent grounded in the entire handbook. Ask it about a problem you're facing (a difficult stakeholder, a stuck retro, prioritization chaos) and it will coach you through it, pointing you to the relevant framework from the notes (SCARF, MATCH, Lencioni's dysfunctions, RICE, etc.) and helping you turn it into a concrete next step.
+
+**Setup:**
+
+```bash
+cp .env.example .env
+```
+
+Then open `.env` and set `OPENAI_API_KEY=sk-...`.
+
+**Usage:**
+
+```bash
+npm run coach
+```
+
+Chat in your terminal; type `exit` to quit. Optionally set `OPENAI_MODEL` or
+`OPENAI_BASE_URL` in `.env` to use a different model/provider (any
+OpenAI-compatible Chat Completions API works).
+
 ## Project structure
 
 - `docs/` — the restructured handbook content (one folder per topic).
 - `original-notes/` — the original, unmodified `notes.md` and its assets.
 - `src/`, `static/` — site code, styling and static assets.
-- `scripts/generate-print-all.mjs` — builds the combined "Print All" document from `docs/`.
+- `scripts/generate-print-all.ts` — builds the combined "Print All" document from `docs/`.
+- `agent/pandacoach.ts` — the PandaCoach mentor agent (see above).
