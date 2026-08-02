@@ -106,6 +106,7 @@ const sidebars: SidebarsConfig = {
         'leadership-coaching-communication/petals',
         'leadership-coaching-communication/pinks-motivation-drivers',
         'leadership-coaching-communication/coveys-circle-of-influence',
+        'leadership-coaching-communication/change-your-questions',
         'leadership-coaching-communication/self-coaching-questions',
         'leadership-coaching-communication/underperformance-questions',
         'leadership-coaching-communication/vuca',

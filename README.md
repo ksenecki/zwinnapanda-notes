@@ -63,7 +63,7 @@ username/repo name.
 You can also trigger a deploy manually from the **Actions** tab using
 "Run workflow" (the workflow has `workflow_dispatch` enabled).
 
-## 🐼 PandaCoach — your AI mentor
+## PandaCoach — your AI mentor
 
 PandaCoach is a chat agent grounded in the entire handbook. Ask it about a problem you're facing (a difficult stakeholder, a stuck retro, prioritization chaos) and it will coach you through it, pointing you to the relevant framework from the notes (SCARF, MATCH, Lencioni's dysfunctions, RICE, etc.) and helping you turn it into a concrete next step.
 
