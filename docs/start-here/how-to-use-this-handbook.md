@@ -1,5 +1,7 @@
 # How to Use This Handbook
 
+> Everything is possible! The impossible just takes longer. - Dan Brown
+
 This handbook is organized as a book, split into chapters you can browse via the sidebar.
 
 - Each **page** covers one framework, model, or concept.

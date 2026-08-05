@@ -1,5 +1,9 @@
 # Quotes
 
+> When you need me but do not want me, then I must stay. When you want me but no longer need me, then I have to go. - Nany McPhee
+
+> Everything is possible! The impossible just takes longer. - Dan Brown
+
 > "If the path you are on is too easy, then you are on the wrong path."
 
 > "If you fail, never give up because FAIL means 'FIRST ATTEMPT IN LEARNING'."
