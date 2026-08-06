@@ -101,30 +101,6 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
-      links: [
-        {
-          title: 'Handbook',
-          items: [
-            {
-              label: 'Start Here',
-              to: '/docs/start-here/about-these-notes',
-            },
-          ],
-        },
-        {
-          title: 'Repository',
-          items: [
-            {
-              label: 'GitHub',
-              href: 'https://github.com/ksenecki/zwinnapanda-notes',
-            },
-            {
-              label: 'Original Notes Archive',
-              href: 'https://github.com/ksenecki/zwinnapanda-notes/blob/main/original-notes/notes.md',
-            },
-          ],
-        },
-      ],
       copyright: `Copyright © ${new Date().getFullYear()} ZwinnaPanda Notes. Built with Docusaurus.`,
     },
     prism: {

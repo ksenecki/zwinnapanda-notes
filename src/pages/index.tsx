@@ -22,11 +22,19 @@ function HomepageHeader() {
           {siteConfig.title}
         </Heading>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
+        <blockquote className={styles.quote}>
+          <p>
+            When you need me but do not want me, then I must stay.
+            <br />
+            When you want me but no longer need me, then I have to go.
+          </p>
+          <cite>- Nany McPhee</cite>
+        </blockquote>
         <div className={styles.buttons}>
           <Link
-            className="button button--outline button--lg"
+            className={`button button--primary button--lg ${styles.primaryButton}`}
             to="/docs/start-here/about-these-notes">
-            Start Reading the Handbook
+            Start Reading the Handbook <span aria-hidden="true">→</span>
           </Link>
         </div>
       </div>

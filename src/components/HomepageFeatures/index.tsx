@@ -42,7 +42,7 @@ const FeatureList: FeatureItem[] = [
   },
 ];
 
-function Feature({title, emoji, description}: FeatureItem) {
+function Feature({title, emoji, description}: FeatureItem): ReactNode {
   return (
     <div className={clsx('col col--4')}>
       <div className="text--center">

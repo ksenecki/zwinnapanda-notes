@@ -1,7 +1,6 @@
 # About These Notes
 
-> When you need me but do not want me, then I must stay.  
-> When you want me but no longer need me, then I have to go. - Nany McPhee
+> Everything is possible! The impossible just takes longer. - Dan Brown
 
 This handbook is a curated, reorganized version of Panda's personal notes on Agile, product management, leadership, team dynamics, metrics, and project management.
 
