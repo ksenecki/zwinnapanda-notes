@@ -110,6 +110,8 @@ const sidebars: SidebarsConfig = {
         'leadership-coaching-communication/self-coaching-questions',
         'leadership-coaching-communication/underperformance-questions',
         'leadership-coaching-communication/vuca',
+        'leadership-coaching-communication/glasls-conflict-escalation-ladder',
+        'leadership-coaching-communication/multipliers-liz-wiseman',
       ],
     },
     {

@@ -2535,6 +2535,67 @@ Agile is a mindset described by 4 Values, defined by 12 Principles, manifested t
 - There are no sub-teams
 - Dev Team treats PO as a team member and helps him
 
+## Friedrich Glasl's Conflict Escalation Ladder
+
+Friedrich Glasl's Conflict Escalation Ladder describes how a disagreement can slowly turn into a destructive conflict. It has **nine stages**, grouped into three broad phases: **Win–Win**, **Win–Lose**, and **Lose–Lose**.
+
+This is most useful as a diagnostic tool, not as a label to attach to people. Ask the people involved where they think the conflict is, then compare that view with what they are actually doing. The behavior often shows that the conflict has moved further up the ladder than anyone expected.
+
+The earlier the escalation is noticed, the more options there are for bringing the conversation back to a constructive place.
+
+### The 9 stages
+
+#### 1. Hardening
+
+Differences become noticeable, but both sides still believe that a mutually acceptable solution is possible.
+
+#### 2. Debate and polemics
+
+The conversation becomes a contest. People spend more energy proving that they are right than trying to understand the other perspective.
+
+#### 3. Actions, not words
+
+Trust in conversation starts to disappear. Instead of discussing the issue directly, people communicate through decisions, omissions, workarounds, or other actions.
+
+#### 4. Images and coalitions
+
+Each side begins to form a negative picture of the other. Allies are recruited, and the conflict starts spreading beyond the people who were directly involved.
+
+#### 5. Loss of face
+
+The issue becomes personal. People try to expose, embarrass, or discredit the other side rather than address the original disagreement.
+
+#### 6. Strategies of threat
+
+Pressure and threats replace cooperation. Each side tries to force the other to give in by raising the perceived cost of resistance.
+
+#### 7. Limited destructive blows
+
+The parties are willing to harm the other side, even when doing so also creates a cost for themselves. Winning matters more than protecting the shared outcome.
+
+#### 8. Fragmentation
+
+The goal is no longer simply to win the disagreement. It becomes an attempt to seriously weaken or dismantle the other side.
+
+#### 9. Together into the abyss
+
+Both sides are prepared to lose everything, provided the other side loses too. At this point, the conflict has become destructive for everyone involved.
+
+### How to use the ladder
+
+1. Ask people where they think they are on the ladder before showing them the detailed descriptions.
+2. Compare the behaviors associated with each stage with what is actually happening.
+3. Identify the highest stage that fits the team's behavior. Intentions are less useful here than observable actions.
+4. Use that assessment to choose an appropriate intervention.
+
+**A practical rule of thumb:**
+
+- **Stages 1–3:** Open dialogue and direct communication are often enough.
+- **Stages 4–6:** Facilitation, mediation, or a neutral third party is usually helpful.
+- **Stages 7–9:** Strong external intervention is generally needed because the conflict has become highly destructive.
+
+The value of the model is that it makes hidden escalation visible. A team may describe its situation as a constructive disagreement, while its behavior already reflects a much later stage. Seeing that gap is often the first step toward changing it.
+
 ## MATCH — Conversation Framework
 
 Some conversations stay stuck at "how's the weather" forever, and some go deep within five minutes. The difference usually isn't the two people involved — it's who goes first, and how well they listen once the other person opens up. MATCH is a simple way to make that happen on purpose instead of by luck.
@@ -2592,7 +2653,168 @@ These questions rarely move us forward. The alternative is the **Learner** minds
 
 Don't aim only to be right; aim to understand. Replace blame with responsibility, judgment with curiosity, and problems with possibilities. Better questions can lead to better decisions, relationships, leadership, and results.
 
+## Multipliers — Liz Wiseman
 
+In Liz Wiseman's model, **Multipliers** are leaders who make the people around them more capable. They do not need to be the person with the quickest answer or the most expertise in the room. Instead, they create the conditions for others to think, contribute, make decisions, and solve difficult problems.
 
+**Diminishers** have the opposite effect. Often without intending to, they make people dependent on them by taking over the thinking, supplying every answer, or controlling the important decisions. The difference is not simply how much a leader achieves personally; it is the amount of capability they leave behind in others.
 
+Wiseman describes five disciplines that distinguish Multipliers from Diminishers.
+
+### The 5 disciplines
+
+#### 1. The Talent Magnet
+
+Multipliers attract talented people and put them where their strengths can make the biggest difference. They give people meaningful ownership instead of trying to control every detail themselves.
+
+#### 2. The Liberator
+
+They create enough safety for people to think out loud, challenge ideas, disagree, and take sensible risks. They maintain high expectations while allowing people to decide how to meet them.
+
+#### 3. The Challenger
+
+Rather than immediately providing solutions, they ask questions and set challenges that stretch people's thinking. They help others see that they are capable of solving problems that initially look too difficult.
+
+#### 4. The Debate Maker
+
+Before making an important decision, they create a disciplined debate. Different perspectives are invited, assumptions are tested, and the real issues are brought into the open. Once the decision is made, they create clarity and commitment around it.
+
+#### 5. The Investor
+
+Multipliers give people ownership of outcomes and hold them accountable for delivering them. When something goes wrong, they do not automatically take over or rescue the person. They provide the support, resources, and coaching needed for that person to succeed.
+
+### Multiplier vs. Diminisher
+
+| Diminisher | Multiplier |
+| --- | --- |
+| Gives answers | Asks questions |
+| Tells people what to do | Gives people ownership |
+| Solves problems personally | Helps others solve problems |
+| Creates dependency | Builds capability |
+| Takes up the space for intelligence | Creates space for others' intelligence |
+| Drives decisions | Creates healthy debate |
+| Rescues people | Holds people accountable |
+| Focuses on their own intelligence | Amplifies the intelligence of others |
+
+### Practical takeaway
+
+The model is useful in small, everyday moments. Before giving an answer, try asking a question. Before taking over a problem, give the other person ownership of solving it. Before making a decision alone, create a debate that surfaces different perspectives.
+
+When someone succeeds, make sure the credit is clear: they succeeded through their own capability, with the right support—not because a leader rescued them.
+
+> A Multiplier does not need to be the smartest person in the room. They help everyone in the room become smarter.
+
+## Friedrich Glasl's Conflict Escalation Ladder
+
+Friedrich Glasl's Conflict Escalation Ladder describes how a disagreement can slowly turn into a destructive conflict. It has **nine stages**, grouped into three broad phases: **Win–Win**, **Win–Lose**, and **Lose–Lose**.
+
+This is most useful as a diagnostic tool, not as a label to attach to people. Ask the people involved where they think the conflict is, then compare that view with what they are actually doing. The behavior often shows that the conflict has moved further up the ladder than anyone expected.
+
+The earlier the escalation is noticed, the more options there are for bringing the conversation back to a constructive place.
+
+### The 9 stages
+
+#### 1. Hardening
+
+Differences become noticeable, but both sides still believe that a mutually acceptable solution is possible.
+
+#### 2. Debate and polemics
+
+The conversation becomes a contest. People spend more energy proving that they are right than trying to understand the other perspective.
+
+#### 3. Actions, not words
+
+Trust in conversation starts to disappear. Instead of discussing the issue directly, people communicate through decisions, omissions, workarounds, or other actions.
+
+#### 4. Images and coalitions
+
+Each side begins to form a negative picture of the other. Allies are recruited, and the conflict starts spreading beyond the people who were directly involved.
+
+#### 5. Loss of face
+
+The issue becomes personal. People try to expose, embarrass, or discredit the other side rather than address the original disagreement.
+
+#### 6. Strategies of threat
+
+Pressure and threats replace cooperation. Each side tries to force the other to give in by raising the perceived cost of resistance.
+
+#### 7. Limited destructive blows
+
+The parties are willing to harm the other side, even when doing so also creates a cost for themselves. Winning matters more than protecting the shared outcome.
+
+#### 8. Fragmentation
+
+The goal is no longer simply to win the disagreement. It becomes an attempt to seriously weaken or dismantle the other side.
+
+#### 9. Together into the abyss
+
+Both sides are prepared to lose everything, provided the other side loses too. At this point, the conflict has become destructive for everyone involved.
+
+### How to use the ladder
+
+1. Ask people where they think they are on the ladder before showing them the detailed descriptions.
+2. Compare the behaviors associated with each stage with what is actually happening.
+3. Identify the highest stage that fits the team's behavior. Intentions are less useful here than observable actions.
+4. Use that assessment to choose an appropriate intervention.
+
+#### A practical rule of thumb
+
+- **Stages 1–3:** Open dialogue and direct communication are often enough.
+- **Stages 4–6:** Facilitation, mediation, or a neutral third party is usually helpful.
+- **Stages 7–9:** Strong external intervention is generally needed because the conflict has become highly destructive.
+
+The value of the model is that it makes hidden escalation visible. A team may describe its situation as a constructive disagreement, while its behavior already reflects a much later stage. Seeing that gap is often the first step toward changing it.
+
+## Multipliers — Liz Wiseman
+
+[Multipliers - Liz Wiseman](https://thewisemangroup.com/books/multipliers/)
+
+In Liz Wiseman's model, **Multipliers** are leaders who make the people around them more capable. They do not need to be the person with the quickest answer or the most expertise in the room. Instead, they create the conditions for others to think, contribute, make decisions, and solve difficult problems.
+
+**Diminishers** have the opposite effect. Often without intending to, they make people dependent on them by taking over the thinking, supplying every answer, or controlling the important decisions. The difference is not simply how much a leader achieves personally; it is the amount of capability they leave behind in others.
+
+Wiseman describes five disciplines that distinguish Multipliers from Diminishers.
+
+### The 5 disciplines
+
+#### 1. The Talent Magnet
+
+Multipliers attract talented people and put them where their strengths can make the biggest difference. They give people meaningful ownership instead of trying to control every detail themselves.
+
+#### 2. The Liberator
+
+They create enough safety for people to think out loud, challenge ideas, disagree, and take sensible risks. They maintain high expectations while allowing people to decide how to meet them.
+
+#### 3. The Challenger
+
+Rather than immediately providing solutions, they ask questions and set challenges that stretch people's thinking. They help others see that they are capable of solving problems that initially look too difficult.
+
+#### 4. The Debate Maker
+
+Before making an important decision, they create a disciplined debate. Different perspectives are invited, assumptions are tested, and the real issues are brought into the open. Once the decision is made, they create clarity and commitment around it.
+
+#### 5. The Investor
+
+Multipliers give people ownership of outcomes and hold them accountable for delivering them. When something goes wrong, they do not automatically take over or rescue the person. They provide the support, resources, and coaching needed for that person to succeed.
+
+### Multiplier vs. Diminisher
+
+| Diminisher | Multiplier |
+| --- | --- |
+| Gives answers | Asks questions |
+| Tells people what to do | Gives people ownership |
+| Solves problems personally | Helps others solve problems |
+| Creates dependency | Builds capability |
+| Takes up the space for intelligence | Creates space for others' intelligence |
+| Drives decisions | Creates healthy debate |
+| Rescues people | Holds people accountable |
+| Focuses on their own intelligence | Amplifies the intelligence of others |
+
+### Practical takeaway
+
+The model is useful in small, everyday moments. Before giving an answer, try asking a question. Before taking over a problem, give the other person ownership of solving it. Before making a decision alone, create a debate that surfaces different perspectives.
+
+When someone succeeds, make sure the credit is clear: they succeeded through their own capability, with the right support—not because a leader rescued them.
+
+> A Multiplier does not need to be the smartest person in the room. They help everyone in the room become smarter.
 
