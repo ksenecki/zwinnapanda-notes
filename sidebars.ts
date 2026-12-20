@@ -98,6 +98,9 @@ const sidebars: SidebarsConfig = {
       items: [
         'leadership-coaching-communication/feedback',
         'leadership-coaching-communication/coaching-conversation',
+        'leadership-coaching-communication/prep-framework',
+        'leadership-coaching-communication/three-two-one-speaking-framework',
+        'leadership-coaching-communication/how-to-win-friends-and-influence-people',
         'leadership-coaching-communication/match-conversation-framework',
         'leadership-coaching-communication/intent-based-leadership',
         'leadership-coaching-communication/shackleton-crisis-resistant-leadership',
