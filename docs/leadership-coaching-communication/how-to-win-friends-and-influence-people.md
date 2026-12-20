@@ -1,4 +1,4 @@
-# *How to Win Friends and Influence People* — Dale Carnegie
+# How to Win Friends and Influence People — Dale Carnegie
 
 A practical guide to building better relationships, earning trust and influencing people without manipulation. The central idea: people respond better when they feel valued, understood and appreciated.
 
