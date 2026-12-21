@@ -97,6 +97,7 @@ const sidebars: SidebarsConfig = {
       label: 'Leadership, Coaching & Communication',
       items: [
         'leadership-coaching-communication/feedback',
+        'leadership-coaching-communication/self-evaluation',
         'leadership-coaching-communication/coaching-conversation',
         'leadership-coaching-communication/prep-framework',
         'leadership-coaching-communication/three-two-one-speaking-framework',

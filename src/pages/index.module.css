@@ -5,9 +5,18 @@
 
 .heroBanner {
   padding: 4rem 0;
-  text-align: center;
   position: relative;
   overflow: hidden;
+}
+
+.heroContent {
+  text-align: center;
+}
+
+.heroContent .pandaImg {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 @media screen and (max-width: 996px) {
@@ -57,6 +66,29 @@
   margin-bottom: 1.5rem;
 }
 
+.recentNotes {
+  border-left: 1px solid var(--ifm-color-emphasis-300);
+  padding: 1rem 0 1rem 1rem;
+  text-align: left;
+  margin-left: auto;
+  font-size: 0.9rem;
+}
+
+.recentNotesTitle {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+}
+
+.recentNotesList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.recentNotesList li + li {
+  margin-top: 0.5rem;
+}
+
 .quote {
   max-width: 42rem;
   margin: 1.5rem auto 2rem;
@@ -71,4 +103,15 @@
   font-size: 0.9rem;
   font-style: normal;
   opacity: 0.8;
+}
+
+@media screen and (max-width: 996px) {
+  .recentNotes {
+    border-left: 0;
+    border-top: 1px solid var(--ifm-color-emphasis-300);
+    margin-top: 1.5rem;
+    margin-left: 0;
+    padding: 1.5rem 1rem 0;
+    font-size: 1rem;
+  }
 }
