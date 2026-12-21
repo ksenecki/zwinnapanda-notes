@@ -3,6 +3,10 @@
 
 const recentNotes = [
   {
+    "title": "Agile Delusions",
+    "docId": "agile/agile-delusions"
+  },
+  {
     "title": "Annual Review and Self-Evaluation",
     "docId": "leadership-coaching-communication/self-evaluation"
   },
@@ -17,10 +21,6 @@ const recentNotes = [
   {
     "title": "PREP Framework",
     "docId": "leadership-coaching-communication/prep-framework"
-  },
-  {
-    "title": "Agile Delusions",
-    "docId": "agile/agile-delusions"
   },
   {
     "title": "VUCA (Volatility, Uncertainty, Complexity, Ambiguity)",

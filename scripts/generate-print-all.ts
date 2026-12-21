@@ -125,11 +125,7 @@ const recentNotes = fs
     const title = content.match(/^#\s+(.+)$/m)?.[1] ?? docId.split('/').pop()!;
     const gitTimestamp =
       latestCommitByFile.get(`docs/${relativePath.replace(/\\/g, '/')}`) ?? 0;
-    // New or locally edited notes may not be represented in Git history yet.
-    // Use file modification time as a fallback so they can appear in New notes
-    // before they are committed.
-    const fileTimestamp = fs.statSync(path.join(docsDir, relativePath)).mtimeMs / 1000;
-    return { title, docId, timestamp: Math.max(gitTimestamp, fileTimestamp) };
+    return { title, docId, timestamp: gitTimestamp };
   })
   .sort((a, b) => b.timestamp - a.timestamp || a.title.localeCompare(b.title))
   .slice(0, 10)
